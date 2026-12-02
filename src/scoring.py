@@ -1,5 +1,5 @@
 """Feasibility and distance-first forecasts under known road conditions."""
-from functools import lru_cache
+from functools import lru_cache, partial
 from .models import CaseData, EPS, Operation, Plan, PlanEval, RouteEval, Snapshot
 from .routing import Router
 
@@ -12,8 +12,10 @@ class Scorer:
         if any(mode not in ("distance", "time") for mode in self.modes):
             raise ValueError(f"Unknown routing policy {policy}")
         self.route = lru_cache(maxsize=4096)(self._route)
+        self.prefix = lru_cache(maxsize=4096)(partial(self._route, require_empty=False))
 
-    def _route(self, truck: str, ops: tuple[Operation, ...]) -> RouteEval:
+    def _route(self, truck: str, ops: tuple[Operation, ...], *, require_empty=True) -> RouteEval:
+        """Check a route, or a staged prefix that may leave cargo on board."""
         case, snapshot = self.case, self.snapshot
         if truck not in case.trucks:
             return RouteEval(False, reason=f"Unknown truck {truck}")
@@ -27,7 +29,7 @@ class Scorer:
             load += amount
             if not 0 <= load <= capacity:
                 return RouteEval(False, reason=f"{truck}: load outside capacity")
-        if load:
+        if require_empty and load:
             return RouteEval(False, reason=f"{truck}: nonempty final load")
         for mode in self.modes:
             node, minute = snapshot.nodes[truck], snapshot.ready_at[truck]

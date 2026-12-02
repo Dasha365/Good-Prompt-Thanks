@@ -1,6 +1,7 @@
 """Parallel chronological replay with local routing on closure updates."""
 from dataclasses import dataclass, field
 from heapq import heappop, heappush
+from time import perf_counter
 from .models import CaseData, EPS, Plan, RouteEval, SimResult, Snapshot, initial_snapshot
 from .routing import Router
 from .scoring import score_plan, score_route
@@ -39,6 +40,9 @@ class Replay:
         self.adaptive = adaptive
         self.seed = seed
         self.global_replans = 0
+        self.global_replan_attempts = 0
+        self.recovery_attempts = 0
+        self.recovery_successes = 0
         self.plan = {v: list(ops) for v, ops in plan.items()}
         snapshot = initial_snapshot(case)
         self.stock = snapshot.stock
@@ -93,17 +97,31 @@ class Replay:
         before = {v: self.plan.get(v, [])[s.stop_index:] for v, s in self.vans.items()}
         # Idle vans cannot restart later: the evaluator has no waiting field.
         must_keep = {v for v in active if self.vans[v].edge or self.vans[v].leg_prefix}
+        diagnostics = {}
+        started = perf_counter()
         after = reoptimize(self.case, snap, before, self.router,
-                           seed=self.seed, active=active, must_keep=must_keep)
+                           seed=self.seed, active=active, must_keep=must_keep,
+                           diagnostics=diagnostics)
+        elapsed_ms = (perf_counter() - started) * 1000
+        self.global_replan_attempts += 1
+        self.recovery_attempts += int(diagnostics["recovery_needed"])
+        self.recovery_successes += int(diagnostics["recovery_succeeded"])
+        details = dict(before=before, after=after, loads=snap.loads, ready_at=ready, nodes=nodes,
+                       stock=snap.stock, closed_edges=sorted(snap.closed_edges),
+                       active=sorted(active), must_keep=sorted(must_keep),
+                       in_transit={v: s.edge for v, s in self.vans.items() if s.edge},
+                       leg_prefixes={v: s.leg_prefix.copy() for v, s in self.vans.items()},
+                       planning_ms=elapsed_ms, **diagnostics)
         if after is None:
+            event = "global_replan_" + diagnostics["status"]
+            self.record(event, minute, **details)
             return
         for truck in active:
             state = self.vans[truck]
             ops = self.plan.setdefault(truck, [])
             ops[state.stop_index:] = after[truck]
         self.global_replans += 1
-        self.record("global_replan", minute, before=before, after=after,
-                    loads=snap.loads, ready_at=ready, nodes=nodes)
+        self.record("global_replan", minute, **details)
 
     def refresh(self, truck, state, minute):
         old = state.remaining_paths()
@@ -211,7 +229,10 @@ class Replay:
                        makespan_minutes=max((v.ready for v in self.vans.values()), default=0),
                        unmet_target=sum(max(0, n) for n in missing.values()),
                        final_stock=self.stock, final_loads=loads, local_replans=self.replans,
-                       global_replans=self.global_replans, reason=reason, route_sheets=sheets)
+                       global_replans=self.global_replans, global_replan_attempts=self.global_replan_attempts,
+                       recovery_attempts=self.recovery_attempts, recovery_successes=self.recovery_successes,
+                       recovery_failures=self.recovery_attempts-self.recovery_successes,
+                       reason=reason, route_sheets=sheets)
         return SimResult(complete, solution, metrics, self.log, reason)
 
 

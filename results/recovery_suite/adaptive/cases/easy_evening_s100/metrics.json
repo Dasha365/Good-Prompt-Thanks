@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "distance_km": 8.850000000000001,
+  "makespan_minutes": 18.51,
+  "unmet_target": 0,
+  "final_stock": {
+    "s000": 56,
+    "s001": 7,
+    "s002": 12,
+    "s003": 6,
+    "s004": 55,
+    "s005": 7,
+    "s006": 9
+  },
+  "final_loads": {
+    "v0": 0,
+    "v1": 0
+  },
+  "local_replans": 1,
+  "global_replans": 1,
+  "global_replan_attempts": 1,
+  "recovery_attempts": 0,
+  "recovery_successes": 0,
+  "recovery_failures": 0,
+  "reason": null
+}

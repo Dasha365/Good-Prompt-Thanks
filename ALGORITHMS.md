@@ -32,6 +32,17 @@ A heap orders van arrivals by time and truck ID. A sorted closure stream is merg
 
 In the control example v0 picks up six scooters at A and enters A–X at minute 0. X–D closes at minute 1. At minute 2 the van reaches X with its six scooters and replans X–C–D. This preserves the original A–X traversal. Heap processing costs \(O(\log K)\) per traversal, plus rerouting work at closure updates.
 
-Optional global adaptive replanning optimizes the suffix once per affected closure. An in-flight van contributes its destination and arrival time to the snapshot. Its onboard load stays assigned to it and its already-traversed prefix goes into its next stop. Finished vans cannot restart later because the solution format cannot encode waiting. Reallocation is accepted only for a feasible strict improvement under the same known graph and actual snapshot. Strict SA cannot start from an infeasible suffix.
+### Global adaptive replanning and recovery
+
+Global adaptive replanning evaluates the remaining plan once per affected closure against the current station inventories, van loads and known closures. An in-flight van contributes the destination of its current edge and the actual arrival time. Completed stops and traversals remain fixed. A van with an unfinished traversal keeps a residual stop so its traversed prefix can be serialized. Finished vans receive no new work.
+
+For a feasible suffix that keeps the required stops, the optimizer runs 96 iterations and accepts a strictly lower objective. If the suffix is infeasible or omits a required stop, recovery checks that total station surplus minus deficit plus onboard cargo equals zero, then constructs a new incumbent.
+
+1. Assign the onboard cargo to reachable deficits first. Choose the loaded van with the fewest feasible destinations. Try candidates in deterministic order by distance, completion time and station ID. Try larger drop quantities first and backtrack over destination and quantity within 256 search states. Prefix scoring permits remaining cargo but checks reachability, load bounds and the deadline.
+2. With the onboard cargo assigned, append capacity-limited pickup/drop pairs using incremental distance per scooter. Retry construction in earliest-finish order with fastest paths if needed.
+3. Move a balanced block of operations to a required van that still lacks a stop, if a fully validated reassignment exists.
+4. Validate the entire candidate using the original strict scorer. Apply the same 96-iteration optimizer with the same active vans and required stops. A feasible recovery replaces an invalid incumbent. If construction fails, retain the live suffix, log the reason, and continue the existing local-routing process.
+
+The recovery regression in `tests/test_recovery.py` closes two delivery roads while both vans are in flight. They exchange destinations and keep their six onboard scooters each. The new routes retain the original traversals and pass the official evaluator. Bounded cargo search and greedy pickup/drop construction can miss feasible assignments.
 
 These modules apply the course's Greedy local choice, A* and uniform-cost graph search, and stochastic local search directly. Their guarantees apply to specific subproblems and checks. The experiment measures results of the combined heuristic on the shared scenarios.

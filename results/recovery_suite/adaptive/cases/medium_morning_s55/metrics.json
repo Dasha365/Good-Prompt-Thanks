@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "distance_km": 40.81,
+  "makespan_minutes": 62.93000000000002,
+  "unmet_target": 0,
+  "final_stock": {
+    "s000": 5,
+    "s001": 4,
+    "s002": 13,
+    "s003": 11,
+    "s004": 3,
+    "s005": 5,
+    "s006": 15,
+    "s007": 14,
+    "s008": 5,
+    "s009": 7,
+    "s010": 14,
+    "s011": 11,
+    "s012": 2,
+    "s013": 4,
+    "s014": 20,
+    "s015": 12,
+    "s016": 3,
+    "s017": 3,
+    "s018": 15,
+    "s019": 15
+  },
+  "final_loads": {
+    "v0": 0,
+    "v1": 0,
+    "v2": 0
+  },
+  "local_replans": 0,
+  "global_replans": 0,
+  "global_replan_attempts": 0,
+  "recovery_attempts": 0,
+  "recovery_successes": 0,
+  "recovery_failures": 0,
+  "reason": null
+}

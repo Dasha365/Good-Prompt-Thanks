@@ -1,0 +1,321 @@
+{
+  "common_success_count": 1000,
+  "modes": {
+    "adaptive": {
+      "overall": {
+        "evaluated": 1000,
+        "complete": 1000,
+        "completion_rate": 1.0,
+        "local_replans": 1500,
+        "global_replans": 350,
+        "distance_km": {
+          "mean": 61.43433,
+          "median": 45.364999999999995,
+          "total": 61434.33
+        },
+        "makespan_minutes": {
+          "mean": 63.98469,
+          "median": 57.355000000000004,
+          "total": 63984.69
+        },
+        "runtime_ms": {
+          "mean": 45.052926800912246,
+          "median": 22.65575001365505,
+          "total": 45052.926800912246
+        },
+        "initial_cost": {
+          "mean": 64462.67981679292,
+          "median": 49060.249800664446,
+          "total": 64462679.81679292
+        },
+        "best_cost": {
+          "mean": 61206.08724754587,
+          "median": 45275.218686106484,
+          "total": 61206087.24754587
+        },
+        "attempted": {
+          "mean": 200.0,
+          "median": 200.0,
+          "total": 200000.0
+        },
+        "accepted": {
+          "mean": 46.561,
+          "median": 46.5,
+          "total": 46561.0
+        },
+        "rejected": {
+          "mean": 153.439,
+          "median": 153.5,
+          "total": 153439.0
+        },
+        "improvement_steps": {
+          "mean": 2.817,
+          "median": 1.0,
+          "total": 2817.0
+        }
+      },
+      "common": {
+        "evaluated": 1000,
+        "complete": 1000,
+        "completion_rate": 1.0,
+        "local_replans": 1500,
+        "global_replans": 350,
+        "distance_km": {
+          "mean": 61.43433,
+          "median": 45.364999999999995,
+          "total": 61434.33
+        },
+        "makespan_minutes": {
+          "mean": 63.98469,
+          "median": 57.355000000000004,
+          "total": 63984.69
+        },
+        "runtime_ms": {
+          "mean": 45.052926800912246,
+          "median": 22.65575001365505,
+          "total": 45052.926800912246
+        },
+        "initial_cost": {
+          "mean": 64462.67981679292,
+          "median": 49060.249800664446,
+          "total": 64462679.81679292
+        },
+        "best_cost": {
+          "mean": 61206.08724754587,
+          "median": 45275.218686106484,
+          "total": 61206087.24754587
+        },
+        "attempted": {
+          "mean": 200.0,
+          "median": 200.0,
+          "total": 200000.0
+        },
+        "accepted": {
+          "mean": 46.561,
+          "median": 46.5,
+          "total": 46561.0
+        },
+        "rejected": {
+          "mean": 153.439,
+          "median": 153.5,
+          "total": 153439.0
+        },
+        "improvement_steps": {
+          "mean": 2.817,
+          "median": 1.0,
+          "total": 2817.0
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "evaluated": 331,
+          "complete": 331,
+          "completion_rate": 1.0,
+          "local_replans": 286,
+          "global_replans": 96,
+          "distance_km": {
+            "mean": 10.404018126888218,
+            "median": 10.25,
+            "total": 3443.73
+          },
+          "makespan_minutes": {
+            "mean": 19.69688821752266,
+            "median": 19.02,
+            "total": 6519.67
+          },
+          "runtime_ms": {
+            "mean": 9.047127795705341,
+            "median": 8.829800004605204,
+            "total": 2994.599300378468
+          },
+          "initial_cost": {
+            "mean": 13986.873584672225,
+            "median": 13630.036294536818,
+            "total": 4629655.156526506
+          },
+          "best_cost": {
+            "mean": 9572.570050968387,
+            "median": 9490.08408839779,
+            "total": 3168520.6868705363
+          },
+          "attempted": {
+            "mean": 200.0,
+            "median": 200.0,
+            "total": 66200.0
+          },
+          "accepted": {
+            "mean": 41.73716012084592,
+            "median": 42.0,
+            "total": 13815.0
+          },
+          "rejected": {
+            "mean": 158.2628398791541,
+            "median": 158.0,
+            "total": 52385.0
+          },
+          "improvement_steps": {
+            "mean": 5.102719033232629,
+            "median": 5.0,
+            "total": 1689.0
+          }
+        },
+        "edge": {
+          "evaluated": 9,
+          "complete": 9,
+          "completion_rate": 1.0,
+          "local_replans": 3,
+          "global_replans": 0,
+          "distance_km": {
+            "mean": 2.8000000000000003,
+            "median": 3.4000000000000004,
+            "total": 25.200000000000003
+          },
+          "makespan_minutes": {
+            "mean": 5.777777777777778,
+            "median": 4.0,
+            "total": 52.0
+          },
+          "runtime_ms": {
+            "mean": 4.361455555125657,
+            "median": 3.8500999798998237,
+            "total": 39.25309999613091
+          },
+          "initial_cost": {
+            "mean": 2333.354951471359,
+            "median": 2000.0220994475137,
+            "total": 21000.194563242232
+          },
+          "best_cost": {
+            "mean": 2333.354951471359,
+            "median": 2000.0220994475137,
+            "total": 21000.194563242232
+          },
+          "attempted": {
+            "mean": 200.0,
+            "median": 200.0,
+            "total": 1800.0
+          },
+          "accepted": {
+            "mean": 21.0,
+            "median": 18.0,
+            "total": 189.0
+          },
+          "rejected": {
+            "mean": 179.0,
+            "median": 182.0,
+            "total": 1611.0
+          },
+          "improvement_steps": {
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "hard": {
+          "evaluated": 330,
+          "complete": 330,
+          "completion_rate": 1.0,
+          "local_replans": 783,
+          "global_replans": 142,
+          "distance_km": {
+            "mean": 129.14409090909092,
+            "median": 125.87499999999999,
+            "total": 42617.55
+          },
+          "makespan_minutes": {
+            "mean": 109.79121212121213,
+            "median": 105.38499999999999,
+            "total": 36231.1
+          },
+          "runtime_ms": {
+            "mean": 104.10904424356748,
+            "median": 103.82109999773093,
+            "total": 34355.98460037727
+          },
+          "initial_cost": {
+            "mean": 130791.49864498767,
+            "median": 128200.13566543438,
+            "total": 43161194.55284593
+          },
+          "best_cost": {
+            "mean": 129464.9827706059,
+            "median": 126610.1712166701,
+            "total": 42723444.31429995
+          },
+          "attempted": {
+            "mean": 200.0,
+            "median": 200.0,
+            "total": 66000.0
+          },
+          "accepted": {
+            "mean": 53.027272727272724,
+            "median": 54.0,
+            "total": 17499.0
+          },
+          "rejected": {
+            "mean": 146.97272727272727,
+            "median": 146.0,
+            "total": 48501.0
+          },
+          "improvement_steps": {
+            "mean": 0.5757575757575758,
+            "median": 0.0,
+            "total": 190.0
+          }
+        },
+        "medium": {
+          "evaluated": 330,
+          "complete": 330,
+          "completion_rate": 1.0,
+          "local_replans": 428,
+          "global_replans": 112,
+          "distance_km": {
+            "mean": 46.50863636363636,
+            "median": 45.635000000000005,
+            "total": 15347.85
+          },
+          "makespan_minutes": {
+            "mean": 64.18763636363636,
+            "median": 61.175,
+            "total": 21181.920000000002
+          },
+          "runtime_ms": {
+            "mean": 23.221484242910236,
+            "median": 22.85585002391599,
+            "total": 7663.089800160378
+          },
+          "initial_cost": {
+            "mean": 50457.06034199164,
+            "median": 49325.201481482945,
+            "total": 16650829.91285724
+          },
+          "best_cost": {
+            "mean": 46342.79409640042,
+            "median": 45580.21366898072,
+            "total": 15293122.051812138
+          },
+          "attempted": {
+            "mean": 200.0,
+            "median": 200.0,
+            "total": 66000.0
+          },
+          "accepted": {
+            "mean": 45.63030303030303,
+            "median": 45.0,
+            "total": 15058.0
+          },
+          "rejected": {
+            "mean": 154.36969696969697,
+            "median": 155.0,
+            "total": 50942.0
+          },
+          "improvement_steps": {
+            "mean": 2.8424242424242423,
+            "median": 1.0,
+            "total": 938.0
+          }
+        }
+      }
+    }
+  }
+}
