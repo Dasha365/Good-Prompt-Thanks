@@ -7,6 +7,7 @@
   const overlay = $('benchmarkOverlay');
   const mapImage = $('benchmarkImage');
   const fleetPanel = $('benchmarkFleet');
+  const routePanel = $('benchmarkRouteSheet');
   const activityPanel = $('benchmarkEvents');
   const detourCase='edge_closure_detour';
   let manifestReady=false;
@@ -105,8 +106,23 @@
           : `<strong>${rover}</strong> changed route at ${esc(pointName(event.node))}.`;
         details=event.reason || (event.new_edge_ids?.length ? `Next road: ${roadName(event.new_edge_ids[0])}` : '');
         break;
-      case 'global_replan':
-        text='Dispatch updated the remaining stops after a closure.';
+      case 'global_replan': {
+        text=event.recovery_succeeded ? 'Recovery succeeded. Dispatch rebuilt the remaining assignments.'
+          : 'Dispatch improved the remaining assignments.';
+        const changed=Object.keys(event.after).filter(id =>
+          JSON.stringify(event.before[id])!==JSON.stringify(event.after[id]));
+        const describe=operations => operations.map(([station,amount]) =>
+          `${pointLabel(stations.get(station).node_id)} ${amount>0 ? '+' : ''}${amount}`).join(', ') || 'no stops';
+        details=changed.map(id=>`${id} · ${describe(event.before[id])} → ${describe(event.after[id])}`).join(' | ');
+        break;
+      }
+      case 'global_replan_failed':
+        text=event.recovery_needed ? 'Recovery failed.' : 'Global replanning failed.';
+        details=event.reason || '';
+        break;
+      case 'global_replan_skipped':
+        text='Global replanning kept the existing assignments.';
+        details=event.reason || '';
         break;
       case 'van_complete':
         text=`<strong>${rover}</strong> finished at ${esc(pointName(event.node))}.`;
@@ -131,6 +147,46 @@
     if (active != null) element.querySelector(`[data-benchmark-truck="${active}"]`)?.focus({preventScroll:true});
   }
 
+  function showFinalResult(data) {
+    const metrics=data.metrics;
+    $('benchmarkFinal').hidden=false;
+    $('resultDistance').textContent=`${metrics.distance_km.toFixed(2)} km`;
+    $('resultMakespan').textContent=`${metrics.makespan_minutes.toFixed(2)} min`;
+    $('resultUnmet').textContent=`${metrics.unmet_target} scooters`;
+    $('resultCompletion').textContent=metrics.complete ? 'Complete' : 'Incomplete';
+    $('resultValidation').textContent=data.solution ? 'Passed official evaluator'
+      : metrics.reason?.startsWith('Validation failed') ? 'Rejected' : 'No completed solution';
+    $('benchmarkAdaptive').textContent=`Adaptive enabled · Global attempts: ${metrics.global_replan_attempts} · Accepted: ${metrics.global_replans} · Recovery needed: ${metrics.recovery_attempts} · Succeeded: ${metrics.recovery_successes} · Failed: ${metrics.recovery_failures}`;
+  }
+
+  function showRouteSheet(truck, sheet, completed) {
+    if (routePanel.dataset.truck===truck.id && !routePanel.hidden) {
+      routePanel.querySelectorAll('li[data-stop-index]').forEach((item,index)=>{
+        item.dataset.served=String(index<completed);
+      });
+      return;
+    }
+    routePanel.dataset.truck=truck.id;
+    routePanel.hidden=false;
+    const stops=sheet.stops.map((stop,index)=>{
+      const station=run.stations.get(stop.station_id);
+      const amount=(stop.pickup || 0)-(stop.drop || 0);
+      return `<li data-stop-index="${index}" data-served="${index<completed}">${esc(pointLabel(station.node_id))} · ${esc(stop.station_id)} · ${amount>0 ? '+' : ''}${amount}</li>`;
+    }).join('');
+    const edges=sheet.traversals.map(leg=>{
+      const edge=run.edgeById.get(leg.edge_id);
+      return `<div class="routeitem"><b>${esc(leg.edge_id)}</b><span>${esc(roadName(leg.edge_id))} · ${leg.depart_minute.toFixed(2)}–${leg.arrive_minute.toFixed(2)} min · ${edge.distance_km} km</span></div>`;
+    }).join('');
+    routePanel.innerHTML=`<h3>Route Sheet · ${esc(truck.id)}</h3>
+      <p>${sheet.distance_km.toFixed(2)} km · End time ${sheet.finish_minute.toFixed(2)} min · Final load ${sheet.final_load}</p>
+      <details open><summary>Recorded service stops (${sheet.stops.length})</summary><ol>${stops}</ol></details>
+      <details><summary>Traversed edges (${sheet.traversals.length})</summary><div class="routeList">${edges}</div></details>`;
+    if (sheet.remaining_operations.length) {
+      const remaining=sheet.remaining_operations.map(([id,count])=>`${esc(id)} ${count>0 ? '+' : ''}${count}`).join(' → ');
+      routePanel.insertAdjacentHTML('beforeend',`<p>Unfinished operations: ${remaining}</p>`);
+    }
+  }
+
   function paint() {
     if (!run) return;
     if (run.referenceImage) alignBenchmarkImage();
@@ -140,10 +196,12 @@
       ? event.closed_edge_ids : []));
     const stock = new Map(scenario.stations.map(s => [s.id, s.available]));
     const loads = new Map(scenario.trucks.map(t => [t.id, t.initial_load]));
+    const served = new Map();
     for (const event of visible) {
       if (event.type === 'pickup' || event.type === 'drop_off') {
         stock.set(event.station_id, event.stock);
         loads.set(event.truck_id, event.load);
+        served.set(event.truck_id,(served.get(event.truck_id) || 0)+1);
       }
     }
     const position = id => P(...points.get(id));
@@ -156,7 +214,7 @@
       streets.get(key).push(edge);
     }
     const routeStyles=new Map();
-    let distance = 0, markers = '', stockBadges = '';
+    let markers = '', stockBadges = '';
     const stationNodes=new Map(scenario.stations.map(station=>[station.node_id,station.id]));
     const labelScale=1/Math.max(1,zoomLevel**.8);
     for (const node of scenario.nodes) {
@@ -189,9 +247,10 @@
     const fleet = [];
     for (const [i, truck] of scenario.trucks.entries()) {
       const color = colors[i % colors.length];
+      const sheet=routes[truck.id];
       const visited=[pointLabel(truck.start_node_id)];
       let world = points.get(truck.start_node_id), heading = 0, activeRoad = null;
-      for (const leg of routes[truck.id].traversals) {
+      for (const leg of sheet.traversals) {
         const edge = edgeById.get(leg.edge_id);
         const departed=leg.depart_minute<=minute;
         const muted=selected!==null && selected!==i;
@@ -202,7 +261,6 @@
         if (leg.arrive_minute<=minute+1e-9) visited.push(pointLabel(leg.target));
         if (minute < leg.depart_minute) continue;
         const fraction = Math.min(1, (minute - leg.depart_minute) / (leg.arrive_minute - leg.depart_minute));
-        distance += edge.distance_km * fraction;
         const sample=benchmarkRoadSample(geometry.get(leg.edge_id),fraction);
         world=sample.point;
         activeRoad=fraction<1 ? leg.edge_id : null;
@@ -214,7 +272,14 @@
       const load = loads.get(truck.id);
       markers += `<g data-benchmark-truck="${i}" ${activeRoad ? `data-active-road="${esc(activeRoad)}"` : ''}>${roverMarker({x,y,heading,zoom:zoomLevel,color,id:i,load,capacity:truck.capacity})}</g>`;
       const path=visited.map(esc).join(' <span class="benchmark-route-arrow">→</span> ');
-      fleet.push(`<button class="van ${selected===i ? 'chosen' : ''}" style="--rover-color:${color}" data-benchmark-truck="${i}" aria-pressed="${selected===i}"><span class="rover-card-head"><strong>Rover ${i+1}</strong><span>On board: ${load}/${truck.capacity}</span></span><span class="rover-path">${path}</span></button>`);
+      const completed=served.get(truck.id) || 0;
+      const nextStop=sheet.stops[completed]?.station_id || sheet.remaining_operations[0]?.[0];
+      const nextNode=nextStop ? pointLabel(run.stations.get(nextStop).node_id) : '—';
+      const positionLabel=activeRoad ? roadName(activeRoad) : visited.at(-1);
+      const left=sheet.stops.length-completed+sheet.remaining_operations.length;
+      const detail=`At ${esc(positionLabel)} · Next ${esc(nextNode)} · Stops ${completed} done / ${left} left`;
+      if (selected===i) showRouteSheet(truck,sheet,completed);
+      fleet.push(`<button class="van ${selected===i ? 'chosen' : ''}" style="--rover-color:${color}" data-benchmark-truck="${i}" aria-pressed="${selected===i}"><span class="rover-card-head"><strong>Rover ${i+1} · ${esc(truck.id)}</strong><span>On board: ${load}/${truck.capacity}</span></span><span class="rover-path">${detail}</span><span class="rover-path">${path}</span></button>`);
     }
     let roads='', closures='';
     const fade=(foreground,amount)=>{
@@ -240,13 +305,14 @@
     }
     overlay.innerHTML = roads + closures + markers + stockBadges;
     updatePanel(fleetPanel,fleet.join(''));
+    if (selected===null) routePanel.hidden=true;
     $('benchmarkClear').disabled = selected === null;
     $('benchmarkFollow').disabled = selected === null;
     $('benchmarkFollow').textContent = following === null ? 'Follow selected' : 'Stop following';
     $('clockmap').textContent = minute.toFixed(1) + ' min';
     $('slotlabel').textContent = scenario.period;
     const deficit = scenario.stations.reduce((sum, s) => sum + Math.max(0, s.target - stock.get(s.id)), 0);
-    $('benchmarkMetrics').textContent = `${distance.toFixed(2)} km · ${minute.toFixed(1)} / ${run.metrics.makespan_minutes.toFixed(1)} min · deficit ${deficit}`;
+    $('benchmarkMetrics').textContent = `Playback · ${minute.toFixed(1)} / ${run.metrics.makespan_minutes.toFixed(1)} min · Current unmet demand ${deficit}`;
     const selectedTruck = selected === null ? null : scenario.trucks[selected].id;
     const roverEvents = visible.filter(e => selectedTruck === null || e.truck_id === selectedTruck || !e.truck_id);
     $('benchmarkActivityTitle').textContent = selected === null ? 'Activity' : `Rover ${selected+1} activity`;
@@ -346,10 +412,11 @@
     document.body.classList.remove('python-benchmark','night');
     document.body.classList.add('city-idle');
     $('benchmarkTransport').hidden = true;
-    $('benchmarkReport').hidden = false;
+    $('benchmarkFinal').hidden=true;
+    routePanel.hidden=true;
     caseSelect.value='';
     describeSelection();
-    for (const id of ['benchmarkMeta','benchmarkMetrics','clockmap','slotlabel']) $(id).textContent='';
+    for (const id of ['benchmarkMeta','benchmarkMetrics','benchmarkAdaptive','clockmap','slotlabel']) $(id).textContent='';
     updatePanel(fleetPanel,'');
     updatePanel(activityPanel,'');
     $('benchmarkActivityTitle').textContent='Activity';
@@ -387,13 +454,12 @@
     event.preventDefault();
     if (!manifestReady || !caseSelect.value) return;
     stop();
-    running = false;
     const button = $('benchmarkSolve');
     button.disabled = true;
     status.textContent = 'Solving in Python…';
     try {
       const response = await fetch('/api/solve', {method:'POST', headers:{'Content-Type':'application/json'},
-        body: JSON.stringify({case_id:caseSelect.value, mode:'sa'})});
+        body: JSON.stringify({case_id:caseSelect.value, mode:'adaptive'})});
       const data = await response.json();
       if (!response.ok) throw Error(data.error);
       const points=benchmarkPoints(data.case.nodes);
@@ -407,7 +473,8 @@
       document.body.classList.remove('city-idle','night');
       document.body.classList.add('python-benchmark');
       $('benchmarkTransport').hidden = false;
-      $('benchmarkReport').hidden = false;
+      showFinalResult(data);
+      routePanel.hidden=true;
       $('mapcount').textContent = `${data.case.nodes.length} nodes / ${data.case.edges.length} directed edges`;
       $('benchmarkMeta').textContent = `${data.case.id} · ${data.case.nodes.length} nodes · ${data.case.stations.length} stations · ${data.case.period}`;
       status.textContent = data.metrics.complete

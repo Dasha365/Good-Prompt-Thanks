@@ -37,19 +37,8 @@ function H(height) {
   return mode === 'osm' ? 0 : height * Math.cos(elevation)*(drawingRegisteredCity ? referenceRegistration.scale : 1);
 }
 
-function xy(i) { return P(nodes[i].x, nodes[i].y); }
 function polygon(points) { return points.map(p => P(...p).map(v => v.toFixed(2)).join(',')).join(' '); }
 function path2(points) { return points.map((p,i) => (i ? 'L' : 'M') + P(...p).join(' ')).join(' '); }
-function line(a,b,attr) {
-  const [x1,y1] = xy(a), [x2,y2] = xy(b);
-  return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" ${attr}/>`;
-}
-function addLog(msg,type='') { logs.unshift({msg,type,t:sim ? sim.clock : 0}); if(logs.length>100) logs.pop(); }
-function clock() {
-  const start = [420,600,1020,1320][sim.s.slot], m = Math.floor(start + sim.clock) % 1440;
-  return `${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`;
-}
-
 function camera() {
   const [cx,cy] = focusPoint ? P(...focusPoint) : [520,330];
   $('camera').setAttribute('transform', `translate(${520+dx} ${330+dy}) scale(${zoomLevel}) translate(${-cx} ${-cy})`);
@@ -98,7 +87,7 @@ function updateCamera(reproject = false) {
     paintFrame = 0;
     if (redrawBase) drawBase();
     redrawBase = false;
-    if (!window.renderBenchmarkOverlay?.()) renderMap();
+    window.renderBenchmarkOverlay?.();
   });
 }
 
@@ -156,11 +145,6 @@ function resetCamera() {
   placeGround(world, center);
   tween({zoom:1, yaw:azimuth+wrapAngle(initialAngle-azimuth), elevation:initialElevation, reset:true});
 }
-function campusView() {
-  interrupt();
-  focusPoint = [(nodes[0].x+nodes[1].x)/2-18,nodes[0].y-4];
-  dx=dy=0; zoomLevel=2.85; updateCamera();
-}
 function zoom(factor) {
   interrupt();
   tween({zoom:clampZoom(zoomLevel*factor)});
@@ -187,15 +171,6 @@ function setMode(next) {
     tween({elevation:next === 'flat' ? Math.PI/2 : initialElevation}, center, anchor);
   }
 }
-function toggleArchitecture() {
-  architectureOnly = !architectureOnly;
-  $('archbtn')?.classList.toggle('active', architectureOnly);
-  ['heat','roadlayer','routes','markers','benchmarkOverlay'].forEach(id => $(id).style.display = architectureOnly ? 'none' : '');
-}
-function toggleNames() { showNames=!showNames; $('namesbtn')?.classList.toggle('active',showNames); updateCamera(true); }
-function toggleHeat() { heat=!heat; $('heatbtn').classList.toggle('active',heat); updateCamera(); }
-function toggleTraffic() { traffic=!traffic; $('trafficbtn').classList.toggle('active',traffic); updateCamera(); }
-
 const pointers = new Map();
 let gesture = null, blockClick = false;
 function contact() {

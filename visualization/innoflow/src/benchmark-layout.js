@@ -10,7 +10,7 @@ const benchmarkImageFrame = {
 // Register the volumetric city to the reference image by the university and
 // Popov Technopark landmarks. Benchmark node positions still come from the JSON.
 const referenceRegistration = (() => {
-  const anchors=[nodes[1],nodes[6]];
+  const anchors=[cityAnchors[1],cityAnchors[6]];
   const imageAnchors=[[210,171],[367,134]];
   const [university,technopark]=anchors;
   const [a,b]=imageAnchors;
@@ -23,7 +23,7 @@ const referenceRegistration = (() => {
     return [benchmarkImageFrame.left+a[0]+c*dx-s*dy,benchmarkImageFrame.top+a[1]+s*dx+c*dy];
   }};
 })();
-const controlPoints = [0,3,4,10,5].map(i=>[nodes[i].x,nodes[i].y]);
+const controlPoints = [0,3,4,10,5].map(i=>[cityAnchors[i].x,cityAnchors[i].y]);
 
 function benchmarkPoints(items) {
   const layout=layoutsBySize.get(items.length);

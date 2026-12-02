@@ -1,4 +1,3 @@
-function distSeg(x,y,a,b){let u=nodes[a],v=nodes[b],vx=v.x-u.x,vy=v.y-u.y,t=Math.max(0,Math.min(1,((x-u.x)*vx+(y-u.y)*vy)/(vx*vx+vy*vy)));return Math.hypot(x-u.x-t*vx,y-u.y-t*vy)}
 // Orthographic world-space extrusion: all visible facades change with the orbit camera.
 function extrude(rings,h,kind='home',base=0){let palette={uni:['#c2a476','#9b774a','#775c3e'],dorm:['#e2e3df','#afb9b9','#819197'],tower:['#e2d4b0','#bfa77b','#8c9fa5'],bridge:['#c5d9df','#789eae','#54778c'],business:['#a0c4d5','#5c91ac','#406779'],sport:['#b5b9a2','#808b74','#667664'],civic:['#c4c9d7','#7e879d','#616a81'],home:['#b5c3be','#7e9694','#526f72']}[kind]||['#b5c3be','#7e9694','#526f72'];let z=H(h),lo=H(base),pts=rings.map(r=>r.map(p=>P(...p))),fmt=p=>p.map(q=>q.join(',')).join(' '),s='',faces=[];if(z>lo){for(let r of pts){for(let i=0;i<r.length;i++){let a=r[i],b=r[(i+1)%r.length];if(a[0]===b[0]&&a[1]===b[1])continue;faces.push({depth:(a[1]+b[1])/2,a,b})}}faces.sort((a,b)=>a.depth-b.depth);for(let {a,b} of faces){let dx=b[0]-a[0],dy=b[1]-a[1];s+=`<polygon points="${fmt([[a[0],a[1]-lo],[b[0],b[1]-lo],[b[0],b[1]-z],[a[0],a[1]-z]])}" fill="${dx>0?palette[1]:palette[2]}" stroke="#344c52" stroke-width=".45"/>`;if(kind!=='bridge')for(let f=lo+H(5);f<z-H(2);f+=H(5)){s+=`<path d="M${a[0]+dx*.08} ${a[1]+dy*.08-f} L${a[0]+dx*.92} ${a[1]+dy*.92-f}" stroke="${kind==='uni'?'#f3d5a3':'#d6eced'}" stroke-opacity=".62" stroke-width="1.1" stroke-dasharray="2 2.2"/>`}else s+=`<path d="M${a[0]} ${a[1]-(z+lo)/2} L${b[0]} ${b[1]-(z+lo)/2}" stroke="#d7edf4" stroke-width="1.2"/>`}}let roof=pts.map(r=>r.map((p,i)=>`${i?'L':'M'}${p[0]} ${p[1]-z}`).join(' ')+' Z').join(' ');return s+`<path d="${roof}" fill="${palette[0]}" fill-rule="evenodd" stroke="#dce8e5" stroke-opacity=".5" stroke-width=".75"/>`}
 function building(x,y,w,d,h,kind='home'){return extrude([[[x,y],[x+w,y],[x+w,y+d],[x,y+d]]],h,kind)}
@@ -68,7 +67,6 @@ function universityModel(ux,uy){
  prism([[59,4],[63,4],[63,9],[59,9]],14,0,'#a6aaa3');
  return `<g class="iu-model"><title>Innopolis University — gold fins, recessed glass lobby and cantilever (approximate photo-based mesh)</title>${faces.sort((a,b)=>a.d-b.d).map(f=>f.svg).join('')}</g>`;
 }
-function universityView(){if(mode!=='iso')setMode('iso');interrupt();azimuth=32*Math.PI/180;elevation=18*Math.PI/180;focusPoint=[nodes[1].x+12,nodes[1].y-14];zoomLevel=5.6;dx=0;dy=58;camera();drawBase();renderMap();}
 
 function drawBase() {
   const benchmark=document.body.classList.contains('provided-layout');
@@ -84,12 +82,12 @@ function drawBase() {
   }
 }
 function drawCityGeometry(){let bg=`<rect x="-1000" y="-1000" width="3040" height="2660" fill="#101f29"/><polygon points="${polygon([[0,0],[780,0],[780,910],[0,910]])}" fill="url(#ground)" stroke="#52716e" stroke-width="1.2"/>`;
-if(mode==='osm'){const z=16,N=2**z,tx=l=>(l+180)/360*N,ty=l=>(1-merc(l)/Math.PI)/2*N;let l=tx(bounds.west),r=tx(bounds.east),t=ty(bounds.north),b=ty(bounds.south);for(let x=Math.floor(l);x<=Math.floor(r);x++)for(let y=Math.floor(t);y<=Math.floor(b);y++){let [px,py]=P((x-l)/(r-l)*780,(y-t)/(b-t)*910);bg+=`<image href="https://tile.openstreetmap.org/${z}/${x}/${y}.png" x="${px}" y="${py}" width="${780*.60/(r-l)+.3}" height="${910*.60/(b-t)+.3}" opacity=".82" onerror="tileFail()"/>`}bg+=`<polygon points="${polygon([[0,0],[780,0],[780,910],[0,910]])}" fill="#0c1d26" opacity=".16"/>`; $('base').innerHTML=bg;return}
+if(mode==='osm'){const z=16,N=2**z,tx=l=>(l+180)/360*N,ty=l=>(1-mercatorLatitude(l)/Math.PI)/2*N;let l=tx(cityBounds.west),r=tx(cityBounds.east),t=ty(cityBounds.north),b=ty(cityBounds.south);for(let x=Math.floor(l);x<=Math.floor(r);x++)for(let y=Math.floor(t);y<=Math.floor(b);y++){let [px,py]=P((x-l)/(r-l)*780,(y-t)/(b-t)*910);bg+=`<image href="https://tile.openstreetmap.org/${z}/${x}/${y}.png" x="${px}" y="${py}" width="${780*.60/(r-l)+.3}" height="${910*.60/(b-t)+.3}" opacity=".82" onerror="tileFail()"/>`}bg+=`<polygon points="${polygon([[0,0],[780,0],[780,910],[0,910]])}" fill="#0c1d26" opacity=".16"/>`; $('base').innerHTML=bg;return}
 for(let y=0;y<910;y+=65)bg+=`<path d="${path2([[0,y],[780,y]])}" stroke="#a4c3b3" stroke-opacity=".055"/>`;for(let x=0;x<780;x+=65)bg+=`<path d="${path2([[x,0],[x,910]])}" stroke="#a4c3b3" stroke-opacity=".055"/>`;
 if(cityGeo){$('base').innerHTML=bg+drawRealGeometry();return;}
 // Landmark footprints are hand-shaped to echo key Innopolis places instead of random blocks.
 let blocks=[],trees=[];
-const campus=nodes[0],uni=nodes[1],med=nodes[2],park=nodes[3],sport=nodes[4],bus=nodes[5],tech=nodes[6],west=nodes[7],east=nodes[8],central=nodes[9],art=nodes[10],depot=nodes[11];
+const campus=cityAnchors[0],uni=cityAnchors[1],med=cityAnchors[2],park=cityAnchors[3],sport=cityAnchors[4],bus=cityAnchors[5],tech=cityAnchors[6],west=cityAnchors[7],east=cityAnchors[8],central=cityAnchors[9],art=cityAnchors[10],depot=cityAnchors[11];
 // Campus reconstruction from the resident's layout: five low dorms, two towers behind, park in front.
 // No extra decorative blocks in the university precinct. Model dimensions are approximate.
 let cx=campus.x,cy=campus.y, ux=uni.x,uy=uni.y;
@@ -139,7 +137,6 @@ bg+=`<polygon points="${polygon([[depot.x-48,depot.y-6],[depot.x+36,depot.y-6],[
 for(let n of [west,east,central,art,tech]){ringTree(trees,n.x-6,n.y-6,34,24,8,3)}
 for(let i=0;i<5;i++)ringTree(trees,park.x-60+i*28,park.y+52,10,6,4,3);
 let items=[...blocks,...trees].sort((a,b)=>P(a.x,a.y+(a.d||0))[1]-P(b.x,b.y+(b.d||0))[1]);for(let b of items){if(b.tree){let [x,y]=P(b.x,b.y),h=mode==='iso'?7:0;bg+=`<ellipse cx="${x+3}" cy="${y+2}" rx="${b.r+2}" ry="${b.r*.55}" fill="#0b1e23" opacity=".38"/><path d="M${x} ${y}v${-h}" stroke="#957e60" stroke-width="1.5"/><circle cx="${x}" cy="${y-h}" r="${b.r}" fill="#527c5d" stroke="#88aa79" stroke-opacity=".4"/>`}else if(b.university){bg+=universityModel(ux,uy)}else if(b.rings){bg+=extrude(b.rings,b.h,b.kind,b.base);if(b.label&&showNames){let [x,y]=P(b.x,b.y);bg+=`<text x="${x}" y="${y-H(b.h)+2}" fill="#25383e" text-anchor="middle" font-size="6" font-weight="bold" pointer-events="none">${b.label}</text>`}}else bg+=building(b.x,b.y,b.w,b.d,b.h,b.kind)}
-if(sim&&sim.s.slot===3)bg+=`<polygon points="${polygon([[0,0],[780,0],[780,910],[0,910]])}" fill="#08152b" opacity=".36"/>`;
 // Compass reflects projected north direction.
 let [nx,ny]=P(390,355),[ccx,ccy]=P(390,455),len=Math.hypot(nx-ccx,ny-ccy),vx=(nx-ccx)/len*22,vy=(ny-ccy)/len*22;bg+=`<g transform="translate(940 548)"><circle r="28" fill="#10232d" stroke="#48636d"/><path d="M0 0L${vx} ${vy}" stroke="#a3f4c9" stroke-width="2.5"/><circle r="3" fill="#a3f4c9"/><text x="${vx*1.48}" y="${vy*1.48+3}" fill="#b9d1d4" text-anchor="middle" font-size="11">N</text></g>`;$('base').innerHTML=bg}
 function tileFail(){$('attribution').textContent='OSM tile unavailable · switch to 2D / 3D-style'}

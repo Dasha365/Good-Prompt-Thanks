@@ -4,6 +4,10 @@ import json
 from threading import Thread
 import unittest
 
+from benchmarks_v2.benchmark import evaluate
+from main import BENCHMARK
+from src.models import read_json
+
 from visualization_server import make_server
 
 
@@ -43,9 +47,35 @@ class VisualizationServerTests(unittest.TestCase):
         self.assertIn("local_replan", [event["type"] for event in replay["events"]])
         self.assertEqual(replay["solution"]["routes"][0]["stops"][-1]["edge_ids"], ["A_X", "X_C", "C_D"])
 
+    def test_adaptive_returns_real_case_and_verified_route_sheets(self):
+        manifest = read_json(BENCHMARK / "manifest.json")["cases"]
+        status, cases = self.request("GET", "/api/cases")
+        self.assertEqual(status, 200)
+        self.assertEqual(cases, manifest)
+        row = next(item for item in cases if item["id"] == "hard_morning_s11")
+        expected_case = read_json(BENCHMARK / row["file"])
+        status, replay = self.request("POST", "/api/solve", {"case_id": row["id"], "mode": "adaptive"})
+        self.assertEqual(status, 200)
+        self.assertEqual(replay["mode"], "adaptive")
+        self.assertEqual(replay["case"], expected_case)
+        self.assertTrue(replay["metrics"]["complete"])
+        self.assertGreater(replay["metrics"]["global_replan_attempts"], 0)
+        self.assertTrue(any(event["type"] == "global_replan" for event in replay["events"]))
+        self.assertEqual(replay["optimization"]["attempted"], 200)
+        official = evaluate(expected_case, replay["solution"])
+        self.assertTrue(official["complete"])
+        self.assertAlmostEqual(official["distance_km"], replay["metrics"]["distance_km"])
+        self.assertAlmostEqual(official["makespan_minutes"], replay["metrics"]["makespan_minutes"])
+        for route in replay["solution"]["routes"]:
+            self.assertEqual(replay["routes"][route["truck_id"]]["stops"], route["stops"])
+
     def test_request_constraints(self):
         payload = {"case_id": "edge_closure_detour", "mode": "greedy"}
         self.assertEqual(self.request("POST", "/api/solve",
                                       payload | {"case_id": "../other"})[0], 400)
         self.assertEqual(self.request("POST", "/api/solve", payload,
                                       {"Origin": "https://example.invalid"})[0], 403)
+        self.assertEqual(self.request("POST", "/api/solve", payload | {"mode": "javascript"})[0], 400)
+        self.assertEqual(self.request("POST", "/api/solve", {})[0], 400)
+        self.assertEqual(self.request("POST", "/api/solve", payload,
+                                      {"Content-Type": "text/plain"})[0], 400)

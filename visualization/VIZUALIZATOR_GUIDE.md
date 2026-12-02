@@ -1,6 +1,11 @@
-# How to plug your solution into the visualizer
+# INNO/FLOW and exported solution playback
 
-The visualizer is a single file, [`vizualizator.html`](vizualizator.html). It takes **three inputs** (two required, one optional):
+From the repository root, run `python visualization_server.py` and open [INNO/FLOW](http://127.0.0.1:8765/). Choose an official case and click **Run ScooterFlow**. The server runs the integrated Python Adaptive pipeline and returns final metrics, traversals, events and optimization history. Select a rover to inspect its route sheet. Use **Play**, **Pause**, speed and the timeline to inspect the recorded run. The result card distinguishes final metrics from playback progress and records whether recovery was needed.
+
+The separate `benchmark_replay.html` utility opens exported files for independent playback. The rest of this guide applies to that utility.
+
+
+The visualizer is a single file, [`benchmark_replay.html`](benchmark_replay.html). It takes **three inputs** (two required, one optional):
 
 1. **Case JSON** — the task instance (city, roads, stations, vans, closures). Usually taken as-is from `benchmarks_v2/cases/*.json`.
 2. **Solution JSON** — the output of your algorithm in a strict format.
@@ -82,7 +87,7 @@ Format rules:
 
 ## 3. How to import a solution into the visualizer
 
-1. Open [`vizualizator.html`](vizualizator.html) in a browser.
+1. Open [`benchmark_replay.html`](benchmark_replay.html) in a browser.
 2. In the **“1 · Benchmark input”** block:
    - **📂 Case JSON** → choose the case file;
    - **🚚 Solution JSON** → choose your solution file;
@@ -203,7 +208,7 @@ The visualizer does **not** validate the log — it just draws the ⟳ markers a
 
 ## 7. Notes
 
-The visualizer never computes a solution on its own — the **▶ Start** button only plays the Solution JSON you loaded. If you want the browser to run your algorithm directly, you can still edit the code: [`vizualizator.html`](vizualizator.html) contains a `solveCase(caseData)` entry point (a reference greedy is included as `greedyV2`). It is no longer wired to any button, so to use it you would call it yourself and pass the result to `evaluateV2`.
+The replay utility plays the supplied Solution JSON. Use INNO/FLOW on localhost for new Python solves.
 
 The reroute log is likewise only displayed, never generated: the visualizer attaches the loaded `reroutes` to the van states and draws the ⟳ markers. See §6.1.
 

@@ -25,7 +25,7 @@ From the project directory, start the local viewer:
 python visualization_server.py
 ```
 
-Open [the viewer on localhost](http://127.0.0.1:8765/). Choose a scenario in **ScooterFlow benchmark** and click **Solve & play** to run Greedy + Simulated Annealing + A*. The server runs the Python solver for the selected JSON and sends the verified routes, actual event log and optimization history back to the browser. The four quick picks include the closure control and 8-, 24- and 64-node examples. The full manifest contains 1,000 selectable cases.
+Open [the viewer on localhost](http://127.0.0.1:8765/). Choose one official scenario in **ScooterFlow benchmark** and click **Run ScooterFlow**. Python builds the initial Greedy plan, optimizes it with Simulated Annealing, routes with A*, and executes it through the Adaptive simulator with local and global replanning. The independent evaluator validates completed solutions. The browser displays the actual Python results and plays back the timestamped traversal sheets and event log. The four quick picks include the closure control and 8-, 24- and 64-node examples. The full manifest contains 1,000 selectable cases.
 
 The Innopolis buildings and streets form the base map. Cases with 8, 24 and 64 nodes use the supplied `map_layouts.json` positions and its reference map image. Five-node control cases keep their original map layout. Node IDs keep the same locations across cases of the same size. Only edges present in the selected JSON are drawn. A two-way street shares one visual line. The layouts illustrate synthetic benchmark roads over the actual city basemap. The benchmark uses its original directed edges, distances, deadlines and closure events.
 
@@ -35,7 +35,7 @@ The Innopolis buildings and streets form the base map. Cases with 8, 24 and 64 n
 - Use **2D**, **3D orbit**, or the fit icon to change the view and refit the current benchmark.
 - Select a rover and click **Follow selected** to keep it centered. Dragging or zooming exits follow mode.
 
-The reference map is shown immediately while the viewer loads available OpenStreetMap geometry in the background. The viewer starts with an empty benchmark selection. To open the original city demo, add `?demo=1` to the viewer URL. Serving from localhost enables real benchmark runs. The [benchmark replay viewer](visualization/benchmark_replay.html) can still load exported JSON files manually.
+The reference map is shown immediately while the viewer loads available OpenStreetMap geometry in the background. The viewer starts with an empty benchmark selection. Choose a rover to inspect its stops, directed edge IDs and traversal times. The final metrics and optimization chart come from the Python run. The activity feed reports recovery only if the simulator recorded it. The [benchmark replay viewer](visualization/benchmark_replay.html) can still load exported JSON files manually.
 
 Frontend source is under `visualization/innoflow`. Run `python visualization/innoflow/build.py` after changing its modules to rebuild the bundled HTML. Camera limits, sensitivity, damping and animation duration are in `visualization/innoflow/src/camera.js`.
 

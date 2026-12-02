@@ -17,7 +17,7 @@ body.embed-map header,body.embed-map .top,body.embed-map .kpis,body.embed-map .s
 #benchmarkReport [id^="benchmark"] { margin-bottom: 6px; }
 #benchmarkSearch:has(#benchmarkOptimization:empty), [hidden] { display: none !important; }
 #benchmarkOverlay [data-benchmark-truck] { cursor: pointer; }
-.python-benchmark :is(.demo-settings,.demo-transport,.demo-sidebar,#stats,#lab,#bench,#heat,#roadlayer,#routes,#markers) { display:none !important; }
+
 
 .benchmark-selection { display:flex; flex-wrap:wrap; gap:7px; align-items:center; margin-top:8px; }
 #benchmarkClear { font-size:11px; padding:5px 8px; }
@@ -35,8 +35,20 @@ body.embed-map header,body.embed-map .top,body.embed-map .kpis,body.embed-map .s
 
 .map-attribution { align-self:flex-end; padding:0 2px; color:#d5e1e2; font-size:10px; text-shadow:0 1px 3px #08141c,0 1px 3px #08141c; }
 
-.city-idle :is(.demo-settings,.demo-transport,.demo-sidebar,#stats,#lab,#bench,#heat,#roadlayer,#routes,#markers,.benchmark-selection,.benchmark-active-only,.mapbadge.legend,#heatbtn,#trafficbtn) { display:none !important; }
+.city-idle :is(.benchmark-selection,.benchmark-active-only,.mapbadge.legend) { display:none !important; }
 
 .provided-layout:not(.provided-volume) #base { display:none; }
 
 .benchmark-street { filter:drop-shadow(0 1px 1px #102630); }
+
+.final-metrics { display:grid; gap:5px; margin:9px 0; }
+.final-metrics div { display:flex; justify-content:space-between; gap:8px; }
+.final-metrics dt { color:var(--muted); }
+.final-metrics dd { margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+#benchmarkRouteSheet .routeList { margin-top:6px; }
+#benchmarkRouteSheet details { margin-top:8px; }
+#benchmarkRouteSheet summary { cursor:pointer; }
+#benchmarkAlgorithm { line-height:1.45; }
+@media(max-width:650px){ #benchmarkAlgorithm { width:100%; } }
+
+#benchmarkRouteSheet [data-served="true"]::after { content:" ? Done"; color:var(--mint); }
