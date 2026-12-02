@@ -1,6 +1,6 @@
-# ScooterFlow
+# A\*phalt
 
-ScooterFlow moves scooters between city stations using an independently implemented distance-first Greedy planner, Simulated Annealing, and A* routing. The simulator runs vans in parallel and replans from the next accessible graph vertex when roads close. Every successful solution is replayed by the unchanged benchmark evaluator.
+A\*phalt moves scooters between city stations using an independently implemented distance-first Greedy planner, Simulated Annealing, and A* routing. The simulator runs vans in parallel and replans from the next accessible graph vertex when roads close. Every successful solution is replayed by the unchanged benchmark evaluator.
 
 ## Run locally
 
@@ -17,7 +17,7 @@ python -m unittest discover -s benchmarks_v2 -v
 
 The `adaptive` mode can reconstruct an infeasible suffix after an affected closure. It allocates onboard cargo first, then rebuilds the remaining pickup/drop trips over open roads. Use `--no-global-replanning` to run `adaptive` with local replanning only. `--show-events` prints forecasts, closures, reroutes and final van state. A failed solve exits with code 1 and saves diagnostic metrics.
 
-## INNO/FLOW visualization
+## A\*phalt visualization
 
 From the project directory, start the local viewer:
 
@@ -25,7 +25,7 @@ From the project directory, start the local viewer:
 python visualization_server.py
 ```
 
-Open [the viewer on localhost](http://127.0.0.1:8765/). Choose one official scenario in **ScooterFlow benchmark** and click **Run ScooterFlow**. Python builds the initial Greedy plan, optimizes it with Simulated Annealing, routes with A*, and executes it through the Adaptive simulator with local and global replanning. The independent evaluator validates completed solutions. The browser displays the actual Python results and plays back the timestamped traversal sheets and event log. The four quick picks include the closure control and 8-, 24- and 64-node examples. The full manifest contains 1,000 selectable cases.
+Open [the viewer on localhost](http://127.0.0.1:8765/). Choose one official scenario in **A\*phalt benchmark** and click **Run A\*phalt**. Python builds the initial Greedy plan, optimizes it with Simulated Annealing, routes with A*, and executes it through the Adaptive simulator with local and global replanning. The independent evaluator validates completed solutions. The browser displays the actual Python results and plays back the timestamped traversal sheets and event log. The four quick picks include the closure control and 8-, 24- and 64-node examples. The full manifest contains 1,000 selectable cases.
 
 The Innopolis buildings and streets form the base map. Cases with 8, 24 and 64 nodes use the supplied `map_layouts.json` positions and its reference map image. Five-node control cases keep their original map layout. Node IDs keep the same locations across cases of the same size. Only edges present in the selected JSON are drawn. A two-way street shares one visual line. The layouts illustrate synthetic benchmark roads over the actual city basemap. The benchmark uses its original directed edges, distances, deadlines and closure events.
 
@@ -71,11 +71,11 @@ python -m experiments.compare
 python -m experiments.compare --input results/recovery_suite
 ```
 
-Each mode checkpoints `results/suite/<mode>/cases.csv` and saves per-case verified solutions and metrics. The runner resumes by case ID for the same configuration. Use a new `--output` directory for a fresh measurement, `--difficulty edge` for the official controls, repeat `--case-id` to select scenarios, or add `--details` to save step-by-step logs. Pass the same directory to `experiments.compare --input` when using a custom output root. Reference means archived Reference Greedy stop assignments executed by ScooterFlow's fastest-path router and simulator with explicit paths. The original archive's automatic-routing CSV remains in the archive.
+Each mode checkpoints `results/suite/<mode>/cases.csv` and saves per-case verified solutions and metrics. The runner resumes by case ID for the same configuration. Use a new `--output` directory for a fresh measurement, `--difficulty edge` for the official controls, repeat `--case-id` to select scenarios, or add `--details` to save step-by-step logs. Pass the same directory to `experiments.compare --input` when using a custom output root. Reference means archived Reference Greedy stop assignments executed by A\*phalt's fastest-path router and simulator with explicit paths. The original archive's automatic-routing CSV remains in the archive.
 
 ## Architecture and limitations
 
-`src/models.py` defines shared contracts. `routing.py` computes paths, `scoring.py` validates known-graph forecasts, `greedy.py` builds feasible initial plans, and `annealing.py` and `adaptive.py` improve them. `simulation.py` executes routes and `exporter.py` writes and independently validates results. See [Algorithms](ALGORITHMS.md), [implementation notes](IMPLEMENTATION_NOTES.md), and [review packages](TEAM_RESPONSIBILITIES.md).
+`src/models.py` defines shared contracts. `routing.py` computes paths, `scoring.py` validates known-graph forecasts, `greedy.py` builds feasible initial plans, and `annealing.py` and `adaptive.py` improve them. `simulation.py` executes routes and `exporter.py` writes and independently validates results. See [Algorithms](ALGORITHMS.md) and [implementation notes](IMPLEMENTATION_NOTES.md).
 
 The route policy tries a shortest-distance plan and then a fastest-time plan for each van. It can miss feasible mixed-objective routes. Greedy can reach a dead end, and SA can converge to a local optimum. Closure events can invalidate a previously feasible route. Adaptive recovery is bounded and may fail to construct a feasible starting suffix for the residual optimizer. Waiting and interactive manual controls are outside the current implementation.
 

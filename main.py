@@ -1,4 +1,4 @@
-"""ScooterFlow command-line pipeline."""
+"""A*phalt command-line pipeline."""
 import argparse
 from pathlib import Path
 from time import perf_counter

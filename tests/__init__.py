@@ -1,1 +1,1 @@
-"""ScooterFlow regression tests."""
+"""A*phalt regression tests."""

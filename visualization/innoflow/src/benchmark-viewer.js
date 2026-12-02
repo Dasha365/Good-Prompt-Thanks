@@ -493,7 +493,7 @@
     if (location.protocol === 'file:') return;
     try {
       const response = await fetch('/api/cases');
-      if (!response.ok) throw Error('Start the local ScooterFlow server.');
+      if (!response.ok) throw Error('Start the local A*phalt server.');
       const cases = await response.json(), byId = new Map(cases.map(item => [item.id, item]));
       caseSelect.querySelectorAll('optgroup').forEach(group=>group.remove());
       for (const [title, rows] of [['Quick picks', presets.map(id => byId.get(id)).filter(Boolean)],

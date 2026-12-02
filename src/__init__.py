@@ -1,1 +1,1 @@
-"""ScooterFlow algorithms and replay."""
+"""A*phalt algorithms and replay."""

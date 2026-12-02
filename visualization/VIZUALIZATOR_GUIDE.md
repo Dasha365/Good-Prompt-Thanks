@@ -1,6 +1,6 @@
-# INNO/FLOW and exported solution playback
+# A\*phalt and exported solution playback
 
-From the repository root, run `python visualization_server.py` and open [INNO/FLOW](http://127.0.0.1:8765/). Choose an official case and click **Run ScooterFlow**. The server runs the integrated Python Adaptive pipeline and returns final metrics, traversals, events and optimization history. Select a rover to inspect its route sheet. Use **Play**, **Pause**, speed and the timeline to inspect the recorded run. The result card distinguishes final metrics from playback progress and records whether recovery was needed.
+From the repository root, run `python visualization_server.py` and open [A\*phalt](http://127.0.0.1:8765/). Choose an official case and click **Run A\*phalt**. The server runs the integrated Python Adaptive pipeline and returns final metrics, traversals, events and optimization history. Select a rover to inspect its route sheet. Use **Play**, **Pause**, speed and the timeline to inspect the recorded run. The result card distinguishes final metrics from playback progress and records whether recovery was needed.
 
 The separate `benchmark_replay.html` utility opens exported files for independent playback. The rest of this guide applies to that utility.
 
@@ -208,7 +208,7 @@ The visualizer does **not** validate the log — it just draws the ⟳ markers a
 
 ## 7. Notes
 
-The replay utility plays the supplied Solution JSON. Use INNO/FLOW on localhost for new Python solves.
+The replay utility plays the supplied Solution JSON. Use A\*phalt on localhost for new Python solves.
 
 The reroute log is likewise only displayed, never generated: the visualizer attaches the loaded `reroutes` to the van states and draws the ⟳ markers. See §6.1.
 

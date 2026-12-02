@@ -1,4 +1,4 @@
-"""Serve INNO/FLOW and run the verified ScooterFlow pipeline on localhost."""
+"""Serve A*phalt and run the verified A*phalt pipeline on localhost."""
 from argparse import ArgumentParser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -96,7 +96,7 @@ def main():
     parser.add_argument("--port", type=int, default=8765)
     options = parser.parse_args()
     with make_server(options.port) as server:
-        print(f"INNO/FLOW: http://127.0.0.1:{server.server_port}/", flush=True)
+        print(f"A*phalt: http://127.0.0.1:{server.server_port}/", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:
