@@ -1,0 +1,14 @@
+{
+  "attempted": 2000,
+  "accepted": 506,
+  "rejected": 1494,
+  "invalid_or_unavailable": 1086,
+  "initial_cost": 96930.53232044198,
+  "best_cost": 96930.53232044198,
+  "convergence": [
+    [
+      0,
+      96930.53232044198
+    ]
+  ]
+}

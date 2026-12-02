@@ -1,0 +1,158 @@
+[
+  {
+    "type": "initial_paths",
+    "at_minute": 0.0,
+    "truck_id": "v0",
+    "node": "A",
+    "paths": [
+      [],
+      [
+        "A_X",
+        "X_D"
+      ]
+    ],
+    "load": 0,
+    "mode": "time"
+  },
+  {
+    "type": "initial_paths",
+    "at_minute": 0.0,
+    "truck_id": "v1",
+    "node": "B",
+    "paths": [],
+    "load": 0,
+    "mode": "time"
+  },
+  {
+    "type": "pickup",
+    "at_minute": 0.0,
+    "truck_id": "v0",
+    "station_id": "a",
+    "node": "A",
+    "amount": 6,
+    "load": 6,
+    "stock": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 0.0,
+    "truck_id": "v0",
+    "edge_id": "A_X",
+    "depart_minute": 0.0,
+    "arrive_minute": 2.0,
+    "source": "A",
+    "target": "X",
+    "load": 6
+  },
+  {
+    "type": "van_complete",
+    "at_minute": 0.0,
+    "truck_id": "v1",
+    "node": "B",
+    "load": 0,
+    "distance_km": 0
+  },
+  {
+    "type": "road_closure",
+    "at_minute": 1,
+    "closed_edge_ids": [
+      "D_X",
+      "X_D"
+    ],
+    "scheduled_minute": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 2.0,
+    "truck_id": "v0",
+    "edge_id": "A_X",
+    "node": "X",
+    "load": 6
+  },
+  {
+    "type": "local_replan",
+    "at_minute": 2.0,
+    "truck_id": "v0",
+    "node": "X",
+    "station_id": "d",
+    "load": 6,
+    "closed_edge_ids": [
+      "X_D"
+    ],
+    "old_paths": [
+      [
+        "X_D"
+      ]
+    ],
+    "new_paths": [
+      [
+        "X_C",
+        "C_D"
+      ]
+    ],
+    "old_edge_ids": [
+      "X_D"
+    ],
+    "new_edge_ids": [
+      "X_C",
+      "C_D"
+    ],
+    "reason": null
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 2.0,
+    "truck_id": "v0",
+    "edge_id": "X_C",
+    "depart_minute": 2.0,
+    "arrive_minute": 5.0,
+    "source": "X",
+    "target": "C",
+    "load": 6
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 5.0,
+    "truck_id": "v0",
+    "edge_id": "X_C",
+    "node": "C",
+    "load": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 5.0,
+    "truck_id": "v0",
+    "edge_id": "C_D",
+    "depart_minute": 5.0,
+    "arrive_minute": 8.0,
+    "source": "C",
+    "target": "D",
+    "load": 6
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 8.0,
+    "truck_id": "v0",
+    "edge_id": "C_D",
+    "node": "D",
+    "load": 6
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 8.0,
+    "truck_id": "v0",
+    "station_id": "d",
+    "node": "D",
+    "amount": -6,
+    "load": 0,
+    "stock": 150
+  },
+  {
+    "type": "van_complete",
+    "at_minute": 8.0,
+    "truck_id": "v0",
+    "node": "D",
+    "load": 0,
+    "distance_km": 3.4000000000000004
+  }
+]

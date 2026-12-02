@@ -1,0 +1,3525 @@
+[
+  {
+    "type": "initial_paths",
+    "at_minute": 0.0,
+    "truck_id": "v0",
+    "node": "n054",
+    "paths": [
+      [
+        "n054_n046"
+      ],
+      [
+        "n046_n045"
+      ],
+      [
+        "n045_n044",
+        "n044_n036",
+        "n036_n028"
+      ],
+      [
+        "n028_n027",
+        "n027_n026",
+        "n026_n034"
+      ],
+      [
+        "n034_n042"
+      ],
+      [
+        "n042_n041"
+      ],
+      [
+        "n041_n033",
+        "n033_n032"
+      ],
+      [
+        "n032_n040"
+      ]
+    ],
+    "load": 0,
+    "mode": "distance"
+  },
+  {
+    "type": "initial_paths",
+    "at_minute": 0.0,
+    "truck_id": "v1",
+    "node": "n055",
+    "paths": [
+      [],
+      [
+        "n055_n054"
+      ],
+      [
+        "n054_n053",
+        "n053_n052"
+      ],
+      [
+        "n052_n060",
+        "n060_n061",
+        "n061_n062"
+      ],
+      [
+        "n062_n061",
+        "n061_n060"
+      ],
+      [
+        "n060_n061",
+        "n061_n062"
+      ],
+      [
+        "n062_n061",
+        "n061_n060",
+        "n060_n059"
+      ],
+      [
+        "n059_n058",
+        "n058_n050"
+      ],
+      [
+        "n050_n058",
+        "n058_n057"
+      ],
+      [
+        "n057_n056",
+        "n056_n048"
+      ]
+    ],
+    "load": 0,
+    "mode": "distance"
+  },
+  {
+    "type": "initial_paths",
+    "at_minute": 0.0,
+    "truck_id": "v2",
+    "node": "n039",
+    "paths": [
+      [
+        "n039_n038"
+      ],
+      [
+        "n038_n037"
+      ],
+      [
+        "n037_n029"
+      ],
+      [
+        "n029_n028",
+        "n028_n027",
+        "n027_n026",
+        "n026_n025"
+      ],
+      [
+        "n025_n017",
+        "n017_n009"
+      ],
+      [
+        "n009_n010",
+        "n010_n002"
+      ],
+      [
+        "n002_n001",
+        "n001_n000"
+      ],
+      [
+        "n000_n001"
+      ],
+      [
+        "n001_n000",
+        "n000_n008"
+      ],
+      [
+        "n008_n009",
+        "n009_n010",
+        "n010_n011"
+      ],
+      [
+        "n011_n003",
+        "n003_n004"
+      ],
+      [
+        "n004_n005"
+      ],
+      [
+        "n005_n004",
+        "n004_n003"
+      ],
+      [
+        "n003_n011"
+      ],
+      [
+        "n011_n019",
+        "n019_n027"
+      ],
+      [
+        "n027_n026",
+        "n026_n034",
+        "n034_n042",
+        "n042_n041"
+      ],
+      [
+        "n041_n033"
+      ],
+      [
+        "n033_n025",
+        "n025_n024"
+      ],
+      [
+        "n024_n025",
+        "n025_n017"
+      ],
+      [
+        "n017_n025",
+        "n025_n026",
+        "n026_n027",
+        "n027_n028",
+        "n028_n036",
+        "n036_n044",
+        "n044_n045",
+        "n045_n046",
+        "n046_n054",
+        "n054_n062",
+        "n062_n063"
+      ]
+    ],
+    "load": 0,
+    "mode": "distance"
+  },
+  {
+    "type": "initial_paths",
+    "at_minute": 0.0,
+    "truck_id": "v3",
+    "node": "n058",
+    "paths": [
+      [
+        "n058_n050",
+        "n050_n049"
+      ],
+      [
+        "n049_n050"
+      ],
+      [
+        "n050_n051",
+        "n051_n059"
+      ],
+      [
+        "n059_n051",
+        "n051_n043"
+      ],
+      [
+        "n043_n044",
+        "n044_n036"
+      ],
+      [
+        "n036_n037",
+        "n037_n038",
+        "n038_n039"
+      ],
+      [
+        "n039_n031"
+      ],
+      [
+        "n031_n023"
+      ],
+      [
+        "n023_n022",
+        "n022_n021"
+      ],
+      [
+        "n021_n029",
+        "n029_n037",
+        "n037_n045",
+        "n045_n053"
+      ],
+      [
+        "n053_n045",
+        "n045_n044"
+      ],
+      [
+        "n044_n036",
+        "n036_n035"
+      ],
+      [
+        "n035_n036"
+      ],
+      [
+        "n036_n028",
+        "n028_n027",
+        "n027_n019"
+      ],
+      [
+        "n019_n020"
+      ],
+      [
+        "n020_n012",
+        "n012_n013",
+        "n013_n005"
+      ],
+      [
+        "n005_n013",
+        "n013_n021",
+        "n021_n029",
+        "n029_n030"
+      ],
+      [
+        "n030_n031",
+        "n031_n023",
+        "n023_n015",
+        "n015_n007"
+      ]
+    ],
+    "load": 0,
+    "mode": "distance"
+  },
+  {
+    "type": "initial_paths",
+    "at_minute": 0.0,
+    "truck_id": "v4",
+    "node": "n014",
+    "paths": [
+      [
+        "n014_n015"
+      ],
+      [
+        "n015_n007"
+      ]
+    ],
+    "load": 0,
+    "mode": "distance"
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 0.0,
+    "truck_id": "v0",
+    "edge_id": "n054_n046",
+    "depart_minute": 0.0,
+    "arrive_minute": 2.04,
+    "source": "n054",
+    "target": "n046",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 0.0,
+    "truck_id": "v1",
+    "station_id": "s046",
+    "node": "n055",
+    "amount": 3,
+    "load": 3,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 0.0,
+    "truck_id": "v1",
+    "edge_id": "n055_n054",
+    "depart_minute": 0.0,
+    "arrive_minute": 2.57,
+    "source": "n055",
+    "target": "n054",
+    "load": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 0.0,
+    "truck_id": "v2",
+    "edge_id": "n039_n038",
+    "depart_minute": 0.0,
+    "arrive_minute": 2.16,
+    "source": "n039",
+    "target": "n038",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 0.0,
+    "truck_id": "v3",
+    "edge_id": "n058_n050",
+    "depart_minute": 0.0,
+    "arrive_minute": 1.7,
+    "source": "n058",
+    "target": "n050",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 0.0,
+    "truck_id": "v4",
+    "edge_id": "n014_n015",
+    "depart_minute": 0.0,
+    "arrive_minute": 2.85,
+    "source": "n014",
+    "target": "n015",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 1.7,
+    "truck_id": "v3",
+    "edge_id": "n058_n050",
+    "node": "n050",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 1.7,
+    "truck_id": "v3",
+    "edge_id": "n050_n049",
+    "depart_minute": 1.7,
+    "arrive_minute": 4.34,
+    "source": "n050",
+    "target": "n049",
+    "load": 0
+  },
+  {
+    "type": "road_closure",
+    "at_minute": 2,
+    "closed_edge_ids": [
+      "n041_n042",
+      "n042_n041"
+    ],
+    "scheduled_minute": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 2.04,
+    "truck_id": "v0",
+    "edge_id": "n054_n046",
+    "node": "n046",
+    "load": 0
+  },
+  {
+    "type": "local_replan",
+    "at_minute": 2.04,
+    "truck_id": "v0",
+    "node": "n046",
+    "station_id": "s039",
+    "load": 0,
+    "closed_edge_ids": [
+      "n042_n041"
+    ],
+    "old_paths": [
+      [],
+      [
+        "n046_n045"
+      ],
+      [
+        "n045_n044",
+        "n044_n036",
+        "n036_n028"
+      ],
+      [
+        "n028_n027",
+        "n027_n026",
+        "n026_n034"
+      ],
+      [
+        "n034_n042"
+      ],
+      [
+        "n042_n041"
+      ],
+      [
+        "n041_n033",
+        "n033_n032"
+      ],
+      [
+        "n032_n040"
+      ]
+    ],
+    "new_paths": [
+      [],
+      [
+        "n046_n045"
+      ],
+      [
+        "n045_n044",
+        "n044_n036",
+        "n036_n028"
+      ],
+      [
+        "n028_n027",
+        "n027_n026",
+        "n026_n034"
+      ],
+      [
+        "n034_n042"
+      ],
+      [
+        "n042_n034",
+        "n034_n033",
+        "n033_n041"
+      ],
+      [
+        "n041_n033",
+        "n033_n032"
+      ],
+      [
+        "n032_n040"
+      ]
+    ],
+    "old_edge_ids": [],
+    "new_edge_ids": [],
+    "reason": null
+  },
+  {
+    "type": "pickup",
+    "at_minute": 2.04,
+    "truck_id": "v0",
+    "station_id": "s039",
+    "node": "n046",
+    "amount": 3,
+    "load": 3,
+    "stock": 7
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 2.04,
+    "truck_id": "v0",
+    "edge_id": "n046_n045",
+    "depart_minute": 2.04,
+    "arrive_minute": 3.7,
+    "source": "n046",
+    "target": "n045",
+    "load": 3
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 2.16,
+    "truck_id": "v2",
+    "edge_id": "n039_n038",
+    "node": "n038",
+    "load": 0
+  },
+  {
+    "type": "local_replan",
+    "at_minute": 2.16,
+    "truck_id": "v2",
+    "node": "n038",
+    "station_id": "s031",
+    "load": 0,
+    "closed_edge_ids": [
+      "n042_n041"
+    ],
+    "old_paths": [
+      [],
+      [
+        "n038_n037"
+      ],
+      [
+        "n037_n029"
+      ],
+      [
+        "n029_n028",
+        "n028_n027",
+        "n027_n026",
+        "n026_n025"
+      ],
+      [
+        "n025_n017",
+        "n017_n009"
+      ],
+      [
+        "n009_n010",
+        "n010_n002"
+      ],
+      [
+        "n002_n001",
+        "n001_n000"
+      ],
+      [
+        "n000_n001"
+      ],
+      [
+        "n001_n000",
+        "n000_n008"
+      ],
+      [
+        "n008_n009",
+        "n009_n010",
+        "n010_n011"
+      ],
+      [
+        "n011_n003",
+        "n003_n004"
+      ],
+      [
+        "n004_n005"
+      ],
+      [
+        "n005_n004",
+        "n004_n003"
+      ],
+      [
+        "n003_n011"
+      ],
+      [
+        "n011_n019",
+        "n019_n027"
+      ],
+      [
+        "n027_n026",
+        "n026_n034",
+        "n034_n042",
+        "n042_n041"
+      ],
+      [
+        "n041_n033"
+      ],
+      [
+        "n033_n025",
+        "n025_n024"
+      ],
+      [
+        "n024_n025",
+        "n025_n017"
+      ],
+      [
+        "n017_n025",
+        "n025_n026",
+        "n026_n027",
+        "n027_n028",
+        "n028_n036",
+        "n036_n044",
+        "n044_n045",
+        "n045_n046",
+        "n046_n054",
+        "n054_n062",
+        "n062_n063"
+      ]
+    ],
+    "new_paths": [
+      [],
+      [
+        "n038_n037"
+      ],
+      [
+        "n037_n029"
+      ],
+      [
+        "n029_n028",
+        "n028_n027",
+        "n027_n026",
+        "n026_n025"
+      ],
+      [
+        "n025_n017",
+        "n017_n009"
+      ],
+      [
+        "n009_n010",
+        "n010_n002"
+      ],
+      [
+        "n002_n001",
+        "n001_n000"
+      ],
+      [
+        "n000_n001"
+      ],
+      [
+        "n001_n000",
+        "n000_n008"
+      ],
+      [
+        "n008_n009",
+        "n009_n010",
+        "n010_n011"
+      ],
+      [
+        "n011_n003",
+        "n003_n004"
+      ],
+      [
+        "n004_n005"
+      ],
+      [
+        "n005_n004",
+        "n004_n003"
+      ],
+      [
+        "n003_n011"
+      ],
+      [
+        "n011_n019",
+        "n019_n027"
+      ],
+      [
+        "n027_n026",
+        "n026_n034",
+        "n034_n033",
+        "n033_n041"
+      ],
+      [
+        "n041_n033"
+      ],
+      [
+        "n033_n025",
+        "n025_n024"
+      ],
+      [
+        "n024_n025",
+        "n025_n017"
+      ],
+      [
+        "n017_n025",
+        "n025_n026",
+        "n026_n027",
+        "n027_n028",
+        "n028_n036",
+        "n036_n044",
+        "n044_n045",
+        "n045_n046",
+        "n046_n054",
+        "n054_n062",
+        "n062_n063"
+      ]
+    ],
+    "old_edge_ids": [],
+    "new_edge_ids": [],
+    "reason": null
+  },
+  {
+    "type": "pickup",
+    "at_minute": 2.16,
+    "truck_id": "v2",
+    "station_id": "s031",
+    "node": "n038",
+    "amount": 4,
+    "load": 4,
+    "stock": 5
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 2.16,
+    "truck_id": "v2",
+    "edge_id": "n038_n037",
+    "depart_minute": 2.16,
+    "arrive_minute": 4.4,
+    "source": "n038",
+    "target": "n037",
+    "load": 4
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 2.57,
+    "truck_id": "v1",
+    "edge_id": "n055_n054",
+    "node": "n054",
+    "load": 3
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 2.57,
+    "truck_id": "v1",
+    "station_id": "s045",
+    "node": "n054",
+    "amount": -3,
+    "load": 0,
+    "stock": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 2.57,
+    "truck_id": "v1",
+    "edge_id": "n054_n053",
+    "depart_minute": 2.57,
+    "arrive_minute": 4.88,
+    "source": "n054",
+    "target": "n053",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 2.85,
+    "truck_id": "v4",
+    "edge_id": "n014_n015",
+    "node": "n015",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 2.85,
+    "truck_id": "v4",
+    "station_id": "s011",
+    "node": "n015",
+    "amount": 2,
+    "load": 2,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 2.85,
+    "truck_id": "v4",
+    "edge_id": "n015_n007",
+    "depart_minute": 2.85,
+    "arrive_minute": 4.98,
+    "source": "n015",
+    "target": "n007",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 3.7,
+    "truck_id": "v0",
+    "edge_id": "n046_n045",
+    "node": "n045",
+    "load": 3
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 3.7,
+    "truck_id": "v0",
+    "station_id": "s038",
+    "node": "n045",
+    "amount": -3,
+    "load": 0,
+    "stock": 9
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 3.7,
+    "truck_id": "v0",
+    "edge_id": "n045_n044",
+    "depart_minute": 3.7,
+    "arrive_minute": 6.04,
+    "source": "n045",
+    "target": "n044",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 4.34,
+    "truck_id": "v3",
+    "edge_id": "n050_n049",
+    "node": "n049",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 4.34,
+    "truck_id": "v3",
+    "station_id": "s041",
+    "node": "n049",
+    "amount": 3,
+    "load": 3,
+    "stock": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 4.34,
+    "truck_id": "v3",
+    "edge_id": "n049_n050",
+    "depart_minute": 4.34,
+    "arrive_minute": 6.359999999999999,
+    "source": "n049",
+    "target": "n050",
+    "load": 3
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 4.4,
+    "truck_id": "v2",
+    "edge_id": "n038_n037",
+    "node": "n037",
+    "load": 4
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 4.4,
+    "truck_id": "v2",
+    "station_id": "s030",
+    "node": "n037",
+    "amount": -4,
+    "load": 0,
+    "stock": 5
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 4.4,
+    "truck_id": "v2",
+    "edge_id": "n037_n029",
+    "depart_minute": 4.4,
+    "arrive_minute": 6.34,
+    "source": "n037",
+    "target": "n029",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 4.88,
+    "truck_id": "v1",
+    "edge_id": "n054_n053",
+    "node": "n053",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 4.88,
+    "truck_id": "v1",
+    "edge_id": "n053_n052",
+    "depart_minute": 4.88,
+    "arrive_minute": 6.98,
+    "source": "n053",
+    "target": "n052",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 4.98,
+    "truck_id": "v4",
+    "edge_id": "n015_n007",
+    "node": "n007",
+    "load": 2
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 4.98,
+    "truck_id": "v4",
+    "station_id": "s006",
+    "node": "n007",
+    "amount": -2,
+    "load": 0,
+    "stock": 7
+  },
+  {
+    "type": "van_complete",
+    "at_minute": 4.98,
+    "truck_id": "v4",
+    "node": "n007",
+    "load": 0,
+    "distance_km": 1.6400000000000001
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 6.04,
+    "truck_id": "v0",
+    "edge_id": "n045_n044",
+    "node": "n044",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 6.04,
+    "truck_id": "v0",
+    "edge_id": "n044_n036",
+    "depart_minute": 6.04,
+    "arrive_minute": 7.77,
+    "source": "n044",
+    "target": "n036",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 6.34,
+    "truck_id": "v2",
+    "edge_id": "n037_n029",
+    "node": "n029",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 6.34,
+    "truck_id": "v2",
+    "station_id": "s022",
+    "node": "n029",
+    "amount": 6,
+    "load": 6,
+    "stock": 10
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 6.34,
+    "truck_id": "v2",
+    "edge_id": "n029_n028",
+    "depart_minute": 6.34,
+    "arrive_minute": 8.91,
+    "source": "n029",
+    "target": "n028",
+    "load": 6
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 6.359999999999999,
+    "truck_id": "v3",
+    "edge_id": "n049_n050",
+    "node": "n050",
+    "load": 3
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 6.359999999999999,
+    "truck_id": "v3",
+    "station_id": "s042",
+    "node": "n050",
+    "amount": -3,
+    "load": 0,
+    "stock": 5
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 6.359999999999999,
+    "truck_id": "v3",
+    "edge_id": "n050_n051",
+    "depart_minute": 6.359999999999999,
+    "arrive_minute": 9.129999999999999,
+    "source": "n050",
+    "target": "n051",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 6.98,
+    "truck_id": "v1",
+    "edge_id": "n053_n052",
+    "node": "n052",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 6.98,
+    "truck_id": "v1",
+    "station_id": "s043",
+    "node": "n052",
+    "amount": 4,
+    "load": 4,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 6.98,
+    "truck_id": "v1",
+    "edge_id": "n052_n060",
+    "depart_minute": 6.98,
+    "arrive_minute": 9.89,
+    "source": "n052",
+    "target": "n060",
+    "load": 4
+  },
+  {
+    "type": "road_closure",
+    "at_minute": 7,
+    "closed_edge_ids": [
+      "n040_n041",
+      "n041_n040"
+    ],
+    "scheduled_minute": 7
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 7.77,
+    "truck_id": "v0",
+    "edge_id": "n044_n036",
+    "node": "n036",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 7.77,
+    "truck_id": "v0",
+    "edge_id": "n036_n028",
+    "depart_minute": 7.77,
+    "arrive_minute": 9.629999999999999,
+    "source": "n036",
+    "target": "n028",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 8.91,
+    "truck_id": "v2",
+    "edge_id": "n029_n028",
+    "node": "n028",
+    "load": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 8.91,
+    "truck_id": "v2",
+    "edge_id": "n028_n027",
+    "depart_minute": 8.91,
+    "arrive_minute": 10.84,
+    "source": "n028",
+    "target": "n027",
+    "load": 6
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 9.129999999999999,
+    "truck_id": "v3",
+    "edge_id": "n050_n051",
+    "node": "n051",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 9.129999999999999,
+    "truck_id": "v3",
+    "edge_id": "n051_n059",
+    "depart_minute": 9.129999999999999,
+    "arrive_minute": 10.719999999999999,
+    "source": "n051",
+    "target": "n059",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 9.629999999999999,
+    "truck_id": "v0",
+    "edge_id": "n036_n028",
+    "node": "n028",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 9.629999999999999,
+    "truck_id": "v0",
+    "station_id": "s021",
+    "node": "n028",
+    "amount": 5,
+    "load": 5,
+    "stock": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 9.629999999999999,
+    "truck_id": "v0",
+    "edge_id": "n028_n027",
+    "depart_minute": 9.629999999999999,
+    "arrive_minute": 11.559999999999999,
+    "source": "n028",
+    "target": "n027",
+    "load": 5
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 9.89,
+    "truck_id": "v1",
+    "edge_id": "n052_n060",
+    "node": "n060",
+    "load": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 9.89,
+    "truck_id": "v1",
+    "edge_id": "n060_n061",
+    "depart_minute": 9.89,
+    "arrive_minute": 11.89,
+    "source": "n060",
+    "target": "n061",
+    "load": 4
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 10.719999999999999,
+    "truck_id": "v3",
+    "edge_id": "n051_n059",
+    "node": "n059",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 10.719999999999999,
+    "truck_id": "v3",
+    "station_id": "s048",
+    "node": "n059",
+    "amount": 2,
+    "load": 2,
+    "stock": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 10.719999999999999,
+    "truck_id": "v3",
+    "edge_id": "n059_n051",
+    "depart_minute": 10.719999999999999,
+    "arrive_minute": 12.999999999999998,
+    "source": "n059",
+    "target": "n051",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 10.84,
+    "truck_id": "v2",
+    "edge_id": "n028_n027",
+    "node": "n027",
+    "load": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 10.84,
+    "truck_id": "v2",
+    "edge_id": "n027_n026",
+    "depart_minute": 10.84,
+    "arrive_minute": 12.85,
+    "source": "n027",
+    "target": "n026",
+    "load": 6
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 11.559999999999999,
+    "truck_id": "v0",
+    "edge_id": "n028_n027",
+    "node": "n027",
+    "load": 5
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 11.559999999999999,
+    "truck_id": "v0",
+    "edge_id": "n027_n026",
+    "depart_minute": 11.559999999999999,
+    "arrive_minute": 13.569999999999999,
+    "source": "n027",
+    "target": "n026",
+    "load": 5
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 11.89,
+    "truck_id": "v1",
+    "edge_id": "n060_n061",
+    "node": "n061",
+    "load": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 11.89,
+    "truck_id": "v1",
+    "edge_id": "n061_n062",
+    "depart_minute": 11.89,
+    "arrive_minute": 13.64,
+    "source": "n061",
+    "target": "n062",
+    "load": 4
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 12.85,
+    "truck_id": "v2",
+    "edge_id": "n027_n026",
+    "node": "n026",
+    "load": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 12.85,
+    "truck_id": "v2",
+    "edge_id": "n026_n025",
+    "depart_minute": 12.85,
+    "arrive_minute": 15.79,
+    "source": "n026",
+    "target": "n025",
+    "load": 6
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 12.999999999999998,
+    "truck_id": "v3",
+    "edge_id": "n059_n051",
+    "node": "n051",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 12.999999999999998,
+    "truck_id": "v3",
+    "edge_id": "n051_n043",
+    "depart_minute": 12.999999999999998,
+    "arrive_minute": 14.879999999999999,
+    "source": "n051",
+    "target": "n043",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 13.569999999999999,
+    "truck_id": "v0",
+    "edge_id": "n027_n026",
+    "node": "n026",
+    "load": 5
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 13.569999999999999,
+    "truck_id": "v0",
+    "edge_id": "n026_n034",
+    "depart_minute": 13.569999999999999,
+    "arrive_minute": 15.239999999999998,
+    "source": "n026",
+    "target": "n034",
+    "load": 5
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 13.64,
+    "truck_id": "v1",
+    "edge_id": "n061_n062",
+    "node": "n062",
+    "load": 4
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 13.64,
+    "truck_id": "v1",
+    "station_id": "s050",
+    "node": "n062",
+    "amount": -4,
+    "load": 0,
+    "stock": 7
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 13.64,
+    "truck_id": "v1",
+    "edge_id": "n062_n061",
+    "depart_minute": 13.64,
+    "arrive_minute": 16.080000000000002,
+    "source": "n062",
+    "target": "n061",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 14.879999999999999,
+    "truck_id": "v3",
+    "edge_id": "n051_n043",
+    "node": "n043",
+    "load": 2
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 14.879999999999999,
+    "truck_id": "v3",
+    "station_id": "s036",
+    "node": "n043",
+    "amount": -2,
+    "load": 0,
+    "stock": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 14.879999999999999,
+    "truck_id": "v3",
+    "edge_id": "n043_n044",
+    "depart_minute": 14.879999999999999,
+    "arrive_minute": 16.91,
+    "source": "n043",
+    "target": "n044",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 15.239999999999998,
+    "truck_id": "v0",
+    "edge_id": "n026_n034",
+    "node": "n034",
+    "load": 5
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 15.239999999999998,
+    "truck_id": "v0",
+    "station_id": "s027",
+    "node": "n034",
+    "amount": -5,
+    "load": 0,
+    "stock": 5
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 15.239999999999998,
+    "truck_id": "v0",
+    "edge_id": "n034_n042",
+    "depart_minute": 15.239999999999998,
+    "arrive_minute": 17.389999999999997,
+    "source": "n034",
+    "target": "n042",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 15.79,
+    "truck_id": "v2",
+    "edge_id": "n026_n025",
+    "node": "n025",
+    "load": 6
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 15.79,
+    "truck_id": "v2",
+    "station_id": "s019",
+    "node": "n025",
+    "amount": -6,
+    "load": 0,
+    "stock": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 15.79,
+    "truck_id": "v2",
+    "edge_id": "n025_n017",
+    "depart_minute": 15.79,
+    "arrive_minute": 17.61,
+    "source": "n025",
+    "target": "n017",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 16.080000000000002,
+    "truck_id": "v1",
+    "edge_id": "n062_n061",
+    "node": "n061",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 16.080000000000002,
+    "truck_id": "v1",
+    "edge_id": "n061_n060",
+    "depart_minute": 16.080000000000002,
+    "arrive_minute": 18.150000000000002,
+    "source": "n061",
+    "target": "n060",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 16.91,
+    "truck_id": "v3",
+    "edge_id": "n043_n044",
+    "node": "n044",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 16.91,
+    "truck_id": "v3",
+    "edge_id": "n044_n036",
+    "depart_minute": 16.91,
+    "arrive_minute": 18.64,
+    "source": "n044",
+    "target": "n036",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 17.389999999999997,
+    "truck_id": "v0",
+    "edge_id": "n034_n042",
+    "node": "n042",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 17.389999999999997,
+    "truck_id": "v0",
+    "station_id": "s035",
+    "node": "n042",
+    "amount": 1,
+    "load": 1,
+    "stock": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 17.389999999999997,
+    "truck_id": "v0",
+    "edge_id": "n042_n034",
+    "depart_minute": 17.389999999999997,
+    "arrive_minute": 19.259999999999998,
+    "source": "n042",
+    "target": "n034",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 17.61,
+    "truck_id": "v2",
+    "edge_id": "n025_n017",
+    "node": "n017",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 17.61,
+    "truck_id": "v2",
+    "edge_id": "n017_n009",
+    "depart_minute": 17.61,
+    "arrive_minute": 19.47,
+    "source": "n017",
+    "target": "n009",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 18.150000000000002,
+    "truck_id": "v1",
+    "edge_id": "n061_n060",
+    "node": "n060",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 18.150000000000002,
+    "truck_id": "v1",
+    "station_id": "s049",
+    "node": "n060",
+    "amount": 3,
+    "load": 3,
+    "stock": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 18.150000000000002,
+    "truck_id": "v1",
+    "edge_id": "n060_n061",
+    "depart_minute": 18.150000000000002,
+    "arrive_minute": 20.150000000000002,
+    "source": "n060",
+    "target": "n061",
+    "load": 3
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 18.64,
+    "truck_id": "v3",
+    "edge_id": "n044_n036",
+    "node": "n036",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 18.64,
+    "truck_id": "v3",
+    "station_id": "s029",
+    "node": "n036",
+    "amount": 2,
+    "load": 2,
+    "stock": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 18.64,
+    "truck_id": "v3",
+    "edge_id": "n036_n037",
+    "depart_minute": 18.64,
+    "arrive_minute": 20.23,
+    "source": "n036",
+    "target": "n037",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 19.259999999999998,
+    "truck_id": "v0",
+    "edge_id": "n042_n034",
+    "node": "n034",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 19.259999999999998,
+    "truck_id": "v0",
+    "edge_id": "n034_n033",
+    "depart_minute": 19.259999999999998,
+    "arrive_minute": 22.29,
+    "source": "n034",
+    "target": "n033",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 19.47,
+    "truck_id": "v2",
+    "edge_id": "n017_n009",
+    "node": "n009",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 19.47,
+    "truck_id": "v2",
+    "station_id": "s008",
+    "node": "n009",
+    "amount": 4,
+    "load": 4,
+    "stock": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 19.47,
+    "truck_id": "v2",
+    "edge_id": "n009_n010",
+    "depart_minute": 19.47,
+    "arrive_minute": 21.58,
+    "source": "n009",
+    "target": "n010",
+    "load": 4
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 20.150000000000002,
+    "truck_id": "v1",
+    "edge_id": "n060_n061",
+    "node": "n061",
+    "load": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 20.150000000000002,
+    "truck_id": "v1",
+    "edge_id": "n061_n062",
+    "depart_minute": 20.150000000000002,
+    "arrive_minute": 21.900000000000002,
+    "source": "n061",
+    "target": "n062",
+    "load": 3
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 20.23,
+    "truck_id": "v3",
+    "edge_id": "n036_n037",
+    "node": "n037",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 20.23,
+    "truck_id": "v3",
+    "edge_id": "n037_n038",
+    "depart_minute": 20.23,
+    "arrive_minute": 22.060000000000002,
+    "source": "n037",
+    "target": "n038",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 21.58,
+    "truck_id": "v2",
+    "edge_id": "n009_n010",
+    "node": "n010",
+    "load": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 21.58,
+    "truck_id": "v2",
+    "edge_id": "n010_n002",
+    "depart_minute": 21.58,
+    "arrive_minute": 23.619999999999997,
+    "source": "n010",
+    "target": "n002",
+    "load": 4
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 21.900000000000002,
+    "truck_id": "v1",
+    "edge_id": "n061_n062",
+    "node": "n062",
+    "load": 3
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 21.900000000000002,
+    "truck_id": "v1",
+    "station_id": "s050",
+    "node": "n062",
+    "amount": -3,
+    "load": 0,
+    "stock": 10
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 21.900000000000002,
+    "truck_id": "v1",
+    "edge_id": "n062_n061",
+    "depart_minute": 21.900000000000002,
+    "arrive_minute": 24.340000000000003,
+    "source": "n062",
+    "target": "n061",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 22.060000000000002,
+    "truck_id": "v3",
+    "edge_id": "n037_n038",
+    "node": "n038",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 22.060000000000002,
+    "truck_id": "v3",
+    "edge_id": "n038_n039",
+    "depart_minute": 22.060000000000002,
+    "arrive_minute": 24.150000000000002,
+    "source": "n038",
+    "target": "n039",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 22.29,
+    "truck_id": "v0",
+    "edge_id": "n034_n033",
+    "node": "n033",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 22.29,
+    "truck_id": "v0",
+    "edge_id": "n033_n041",
+    "depart_minute": 22.29,
+    "arrive_minute": 24.009999999999998,
+    "source": "n033",
+    "target": "n041",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 23.619999999999997,
+    "truck_id": "v2",
+    "edge_id": "n010_n002",
+    "node": "n002",
+    "load": 4
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 23.619999999999997,
+    "truck_id": "v2",
+    "station_id": "s002",
+    "node": "n002",
+    "amount": -4,
+    "load": 0,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 23.619999999999997,
+    "truck_id": "v2",
+    "edge_id": "n002_n001",
+    "depart_minute": 23.619999999999997,
+    "arrive_minute": 26.249999999999996,
+    "source": "n002",
+    "target": "n001",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 24.009999999999998,
+    "truck_id": "v0",
+    "edge_id": "n033_n041",
+    "node": "n041",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 24.009999999999998,
+    "truck_id": "v0",
+    "station_id": "s034",
+    "node": "n041",
+    "amount": -1,
+    "load": 0,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 24.009999999999998,
+    "truck_id": "v0",
+    "edge_id": "n041_n033",
+    "depart_minute": 24.009999999999998,
+    "arrive_minute": 25.919999999999998,
+    "source": "n041",
+    "target": "n033",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 24.150000000000002,
+    "truck_id": "v3",
+    "edge_id": "n038_n039",
+    "node": "n039",
+    "load": 2
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 24.150000000000002,
+    "truck_id": "v3",
+    "station_id": "s032",
+    "node": "n039",
+    "amount": -2,
+    "load": 0,
+    "stock": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 24.150000000000002,
+    "truck_id": "v3",
+    "edge_id": "n039_n031",
+    "depart_minute": 24.150000000000002,
+    "arrive_minute": 26.840000000000003,
+    "source": "n039",
+    "target": "n031",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 24.340000000000003,
+    "truck_id": "v1",
+    "edge_id": "n062_n061",
+    "node": "n061",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 24.340000000000003,
+    "truck_id": "v1",
+    "edge_id": "n061_n060",
+    "depart_minute": 24.340000000000003,
+    "arrive_minute": 26.410000000000004,
+    "source": "n061",
+    "target": "n060",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 25.919999999999998,
+    "truck_id": "v0",
+    "edge_id": "n041_n033",
+    "node": "n033",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 25.919999999999998,
+    "truck_id": "v0",
+    "edge_id": "n033_n032",
+    "depart_minute": 25.919999999999998,
+    "arrive_minute": 28.88,
+    "source": "n033",
+    "target": "n032",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 26.249999999999996,
+    "truck_id": "v2",
+    "edge_id": "n002_n001",
+    "node": "n001",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 26.249999999999996,
+    "truck_id": "v2",
+    "edge_id": "n001_n000",
+    "depart_minute": 26.249999999999996,
+    "arrive_minute": 28.059999999999995,
+    "source": "n001",
+    "target": "n000",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 26.410000000000004,
+    "truck_id": "v1",
+    "edge_id": "n061_n060",
+    "node": "n060",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 26.410000000000004,
+    "truck_id": "v1",
+    "edge_id": "n060_n059",
+    "depart_minute": 26.410000000000004,
+    "arrive_minute": 28.290000000000003,
+    "source": "n060",
+    "target": "n059",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 26.840000000000003,
+    "truck_id": "v3",
+    "edge_id": "n039_n031",
+    "node": "n031",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 26.840000000000003,
+    "truck_id": "v3",
+    "station_id": "s024",
+    "node": "n031",
+    "amount": 1,
+    "load": 1,
+    "stock": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 26.840000000000003,
+    "truck_id": "v3",
+    "edge_id": "n031_n023",
+    "depart_minute": 26.840000000000003,
+    "arrive_minute": 28.690000000000005,
+    "source": "n031",
+    "target": "n023",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 28.059999999999995,
+    "truck_id": "v2",
+    "edge_id": "n001_n000",
+    "node": "n000",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 28.059999999999995,
+    "truck_id": "v2",
+    "station_id": "s000",
+    "node": "n000",
+    "amount": 3,
+    "load": 3,
+    "stock": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 28.059999999999995,
+    "truck_id": "v2",
+    "edge_id": "n000_n001",
+    "depart_minute": 28.059999999999995,
+    "arrive_minute": 30.219999999999995,
+    "source": "n000",
+    "target": "n001",
+    "load": 3
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 28.290000000000003,
+    "truck_id": "v1",
+    "edge_id": "n060_n059",
+    "node": "n059",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 28.290000000000003,
+    "truck_id": "v1",
+    "station_id": "s048",
+    "node": "n059",
+    "amount": 1,
+    "load": 1,
+    "stock": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 28.290000000000003,
+    "truck_id": "v1",
+    "edge_id": "n059_n058",
+    "depart_minute": 28.290000000000003,
+    "arrive_minute": 31.020000000000003,
+    "source": "n059",
+    "target": "n058",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 28.690000000000005,
+    "truck_id": "v3",
+    "edge_id": "n031_n023",
+    "node": "n023",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 28.690000000000005,
+    "truck_id": "v3",
+    "station_id": "s017",
+    "node": "n023",
+    "amount": -1,
+    "load": 0,
+    "stock": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 28.690000000000005,
+    "truck_id": "v3",
+    "edge_id": "n023_n022",
+    "depart_minute": 28.690000000000005,
+    "arrive_minute": 30.710000000000004,
+    "source": "n023",
+    "target": "n022",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 28.88,
+    "truck_id": "v0",
+    "edge_id": "n033_n032",
+    "node": "n032",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 28.88,
+    "truck_id": "v0",
+    "station_id": "s025",
+    "node": "n032",
+    "amount": 2,
+    "load": 2,
+    "stock": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 28.88,
+    "truck_id": "v0",
+    "edge_id": "n032_n040",
+    "depart_minute": 28.88,
+    "arrive_minute": 31.869999999999997,
+    "source": "n032",
+    "target": "n040",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 30.219999999999995,
+    "truck_id": "v2",
+    "edge_id": "n000_n001",
+    "node": "n001",
+    "load": 3
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 30.219999999999995,
+    "truck_id": "v2",
+    "station_id": "s001",
+    "node": "n001",
+    "amount": -3,
+    "load": 0,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 30.219999999999995,
+    "truck_id": "v2",
+    "edge_id": "n001_n000",
+    "depart_minute": 30.219999999999995,
+    "arrive_minute": 32.029999999999994,
+    "source": "n001",
+    "target": "n000",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 30.710000000000004,
+    "truck_id": "v3",
+    "edge_id": "n023_n022",
+    "node": "n022",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 30.710000000000004,
+    "truck_id": "v3",
+    "edge_id": "n022_n021",
+    "depart_minute": 30.710000000000004,
+    "arrive_minute": 33.06,
+    "source": "n022",
+    "target": "n021",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 31.020000000000003,
+    "truck_id": "v1",
+    "edge_id": "n059_n058",
+    "node": "n058",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 31.020000000000003,
+    "truck_id": "v1",
+    "edge_id": "n058_n050",
+    "depart_minute": 31.020000000000003,
+    "arrive_minute": 32.720000000000006,
+    "source": "n058",
+    "target": "n050",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 31.869999999999997,
+    "truck_id": "v0",
+    "edge_id": "n032_n040",
+    "node": "n040",
+    "load": 2
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 31.869999999999997,
+    "truck_id": "v0",
+    "station_id": "s033",
+    "node": "n040",
+    "amount": -2,
+    "load": 0,
+    "stock": 2
+  },
+  {
+    "type": "van_complete",
+    "at_minute": 31.869999999999997,
+    "truck_id": "v0",
+    "node": "n040",
+    "load": 0,
+    "distance_km": 11.56
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 32.029999999999994,
+    "truck_id": "v2",
+    "edge_id": "n001_n000",
+    "node": "n000",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 32.029999999999994,
+    "truck_id": "v2",
+    "edge_id": "n000_n008",
+    "depart_minute": 32.029999999999994,
+    "arrive_minute": 34.879999999999995,
+    "source": "n000",
+    "target": "n008",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 32.720000000000006,
+    "truck_id": "v1",
+    "edge_id": "n058_n050",
+    "node": "n050",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 32.720000000000006,
+    "truck_id": "v1",
+    "station_id": "s042",
+    "node": "n050",
+    "amount": -1,
+    "load": 0,
+    "stock": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 32.720000000000006,
+    "truck_id": "v1",
+    "edge_id": "n050_n058",
+    "depart_minute": 32.720000000000006,
+    "arrive_minute": 35.190000000000005,
+    "source": "n050",
+    "target": "n058",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 33.06,
+    "truck_id": "v3",
+    "edge_id": "n022_n021",
+    "node": "n021",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 33.06,
+    "truck_id": "v3",
+    "station_id": "s015",
+    "node": "n021",
+    "amount": 2,
+    "load": 2,
+    "stock": 9
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 33.06,
+    "truck_id": "v3",
+    "edge_id": "n021_n029",
+    "depart_minute": 33.06,
+    "arrive_minute": 35.5,
+    "source": "n021",
+    "target": "n029",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 34.879999999999995,
+    "truck_id": "v2",
+    "edge_id": "n000_n008",
+    "node": "n008",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 34.879999999999995,
+    "truck_id": "v2",
+    "station_id": "s007",
+    "node": "n008",
+    "amount": 3,
+    "load": 3,
+    "stock": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 34.879999999999995,
+    "truck_id": "v2",
+    "edge_id": "n008_n009",
+    "depart_minute": 34.879999999999995,
+    "arrive_minute": 37.97,
+    "source": "n008",
+    "target": "n009",
+    "load": 3
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 35.190000000000005,
+    "truck_id": "v1",
+    "edge_id": "n050_n058",
+    "node": "n058",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 35.190000000000005,
+    "truck_id": "v1",
+    "edge_id": "n058_n057",
+    "depart_minute": 35.190000000000005,
+    "arrive_minute": 38.010000000000005,
+    "source": "n058",
+    "target": "n057",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 35.5,
+    "truck_id": "v3",
+    "edge_id": "n021_n029",
+    "node": "n029",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 35.5,
+    "truck_id": "v3",
+    "edge_id": "n029_n037",
+    "depart_minute": 35.5,
+    "arrive_minute": 38.12,
+    "source": "n029",
+    "target": "n037",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 37.97,
+    "truck_id": "v2",
+    "edge_id": "n008_n009",
+    "node": "n009",
+    "load": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 37.97,
+    "truck_id": "v2",
+    "edge_id": "n009_n010",
+    "depart_minute": 37.97,
+    "arrive_minute": 40.08,
+    "source": "n009",
+    "target": "n010",
+    "load": 3
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 38.010000000000005,
+    "truck_id": "v1",
+    "edge_id": "n058_n057",
+    "node": "n057",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 38.010000000000005,
+    "truck_id": "v1",
+    "station_id": "s047",
+    "node": "n057",
+    "amount": 1,
+    "load": 1,
+    "stock": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 38.010000000000005,
+    "truck_id": "v1",
+    "edge_id": "n057_n056",
+    "depart_minute": 38.010000000000005,
+    "arrive_minute": 40.550000000000004,
+    "source": "n057",
+    "target": "n056",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 38.12,
+    "truck_id": "v3",
+    "edge_id": "n029_n037",
+    "node": "n037",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 38.12,
+    "truck_id": "v3",
+    "edge_id": "n037_n045",
+    "depart_minute": 38.12,
+    "arrive_minute": 40.559999999999995,
+    "source": "n037",
+    "target": "n045",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 40.08,
+    "truck_id": "v2",
+    "edge_id": "n009_n010",
+    "node": "n010",
+    "load": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 40.08,
+    "truck_id": "v2",
+    "edge_id": "n010_n011",
+    "depart_minute": 40.08,
+    "arrive_minute": 41.949999999999996,
+    "source": "n010",
+    "target": "n011",
+    "load": 3
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 40.550000000000004,
+    "truck_id": "v1",
+    "edge_id": "n057_n056",
+    "node": "n056",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 40.550000000000004,
+    "truck_id": "v1",
+    "edge_id": "n056_n048",
+    "depart_minute": 40.550000000000004,
+    "arrive_minute": 42.81,
+    "source": "n056",
+    "target": "n048",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 40.559999999999995,
+    "truck_id": "v3",
+    "edge_id": "n037_n045",
+    "node": "n045",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 40.559999999999995,
+    "truck_id": "v3",
+    "edge_id": "n045_n053",
+    "depart_minute": 40.559999999999995,
+    "arrive_minute": 42.989999999999995,
+    "source": "n045",
+    "target": "n053",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 41.949999999999996,
+    "truck_id": "v2",
+    "edge_id": "n010_n011",
+    "node": "n011",
+    "load": 3
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 41.949999999999996,
+    "truck_id": "v2",
+    "station_id": "s009",
+    "node": "n011",
+    "amount": -3,
+    "load": 0,
+    "stock": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 41.949999999999996,
+    "truck_id": "v2",
+    "edge_id": "n011_n003",
+    "depart_minute": 41.949999999999996,
+    "arrive_minute": 43.66,
+    "source": "n011",
+    "target": "n003",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 42.81,
+    "truck_id": "v1",
+    "edge_id": "n056_n048",
+    "node": "n048",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 42.81,
+    "truck_id": "v1",
+    "station_id": "s040",
+    "node": "n048",
+    "amount": -1,
+    "load": 0,
+    "stock": 1
+  },
+  {
+    "type": "van_complete",
+    "at_minute": 42.81,
+    "truck_id": "v1",
+    "node": "n048",
+    "load": 0,
+    "distance_km": 15.849999999999998
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 42.989999999999995,
+    "truck_id": "v3",
+    "edge_id": "n045_n053",
+    "node": "n053",
+    "load": 2
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 42.989999999999995,
+    "truck_id": "v3",
+    "station_id": "s044",
+    "node": "n053",
+    "amount": -2,
+    "load": 0,
+    "stock": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 42.989999999999995,
+    "truck_id": "v3",
+    "edge_id": "n053_n045",
+    "depart_minute": 42.989999999999995,
+    "arrive_minute": 45.28999999999999,
+    "source": "n053",
+    "target": "n045",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 43.66,
+    "truck_id": "v2",
+    "edge_id": "n011_n003",
+    "node": "n003",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 43.66,
+    "truck_id": "v2",
+    "edge_id": "n003_n004",
+    "depart_minute": 43.66,
+    "arrive_minute": 45.65,
+    "source": "n003",
+    "target": "n004",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 45.28999999999999,
+    "truck_id": "v3",
+    "edge_id": "n053_n045",
+    "node": "n045",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 45.28999999999999,
+    "truck_id": "v3",
+    "edge_id": "n045_n044",
+    "depart_minute": 45.28999999999999,
+    "arrive_minute": 47.629999999999995,
+    "source": "n045",
+    "target": "n044",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 45.65,
+    "truck_id": "v2",
+    "edge_id": "n003_n004",
+    "node": "n004",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 45.65,
+    "truck_id": "v2",
+    "station_id": "s004",
+    "node": "n004",
+    "amount": 2,
+    "load": 2,
+    "stock": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 45.65,
+    "truck_id": "v2",
+    "edge_id": "n004_n005",
+    "depart_minute": 45.65,
+    "arrive_minute": 47.51,
+    "source": "n004",
+    "target": "n005",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 47.51,
+    "truck_id": "v2",
+    "edge_id": "n004_n005",
+    "node": "n005",
+    "load": 2
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 47.51,
+    "truck_id": "v2",
+    "station_id": "s005",
+    "node": "n005",
+    "amount": -2,
+    "load": 0,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 47.51,
+    "truck_id": "v2",
+    "edge_id": "n005_n004",
+    "depart_minute": 47.51,
+    "arrive_minute": 49.379999999999995,
+    "source": "n005",
+    "target": "n004",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 47.629999999999995,
+    "truck_id": "v3",
+    "edge_id": "n045_n044",
+    "node": "n044",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 47.629999999999995,
+    "truck_id": "v3",
+    "station_id": "s037",
+    "node": "n044",
+    "amount": 1,
+    "load": 1,
+    "stock": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 47.629999999999995,
+    "truck_id": "v3",
+    "edge_id": "n044_n036",
+    "depart_minute": 47.629999999999995,
+    "arrive_minute": 49.35999999999999,
+    "source": "n044",
+    "target": "n036",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 49.35999999999999,
+    "truck_id": "v3",
+    "edge_id": "n044_n036",
+    "node": "n036",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 49.35999999999999,
+    "truck_id": "v3",
+    "edge_id": "n036_n035",
+    "depart_minute": 49.35999999999999,
+    "arrive_minute": 51.56999999999999,
+    "source": "n036",
+    "target": "n035",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 49.379999999999995,
+    "truck_id": "v2",
+    "edge_id": "n005_n004",
+    "node": "n004",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 49.379999999999995,
+    "truck_id": "v2",
+    "edge_id": "n004_n003",
+    "depart_minute": 49.379999999999995,
+    "arrive_minute": 51.87,
+    "source": "n004",
+    "target": "n003",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 51.56999999999999,
+    "truck_id": "v3",
+    "edge_id": "n036_n035",
+    "node": "n035",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 51.56999999999999,
+    "truck_id": "v3",
+    "station_id": "s028",
+    "node": "n035",
+    "amount": -1,
+    "load": 0,
+    "stock": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 51.56999999999999,
+    "truck_id": "v3",
+    "edge_id": "n035_n036",
+    "depart_minute": 51.56999999999999,
+    "arrive_minute": 54.41,
+    "source": "n035",
+    "target": "n036",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 51.87,
+    "truck_id": "v2",
+    "edge_id": "n004_n003",
+    "node": "n003",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 51.87,
+    "truck_id": "v2",
+    "station_id": "s003",
+    "node": "n003",
+    "amount": 1,
+    "load": 1,
+    "stock": 5
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 51.87,
+    "truck_id": "v2",
+    "edge_id": "n003_n011",
+    "depart_minute": 51.87,
+    "arrive_minute": 53.559999999999995,
+    "source": "n003",
+    "target": "n011",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 53.559999999999995,
+    "truck_id": "v2",
+    "edge_id": "n003_n011",
+    "node": "n011",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 53.559999999999995,
+    "truck_id": "v2",
+    "station_id": "s009",
+    "node": "n011",
+    "amount": -1,
+    "load": 0,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 53.559999999999995,
+    "truck_id": "v2",
+    "edge_id": "n011_n019",
+    "depart_minute": 53.559999999999995,
+    "arrive_minute": 55.19,
+    "source": "n011",
+    "target": "n019",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 54.41,
+    "truck_id": "v3",
+    "edge_id": "n035_n036",
+    "node": "n036",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 54.41,
+    "truck_id": "v3",
+    "station_id": "s029",
+    "node": "n036",
+    "amount": 1,
+    "load": 1,
+    "stock": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 54.41,
+    "truck_id": "v3",
+    "edge_id": "n036_n028",
+    "depart_minute": 54.41,
+    "arrive_minute": 56.269999999999996,
+    "source": "n036",
+    "target": "n028",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 55.19,
+    "truck_id": "v2",
+    "edge_id": "n011_n019",
+    "node": "n019",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 55.19,
+    "truck_id": "v2",
+    "edge_id": "n019_n027",
+    "depart_minute": 55.19,
+    "arrive_minute": 57.339999999999996,
+    "source": "n019",
+    "target": "n027",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 56.269999999999996,
+    "truck_id": "v3",
+    "edge_id": "n036_n028",
+    "node": "n028",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 56.269999999999996,
+    "truck_id": "v3",
+    "edge_id": "n028_n027",
+    "depart_minute": 56.269999999999996,
+    "arrive_minute": 58.199999999999996,
+    "source": "n028",
+    "target": "n027",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 57.339999999999996,
+    "truck_id": "v2",
+    "edge_id": "n019_n027",
+    "node": "n027",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 57.339999999999996,
+    "truck_id": "v2",
+    "station_id": "s020",
+    "node": "n027",
+    "amount": 2,
+    "load": 2,
+    "stock": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 57.339999999999996,
+    "truck_id": "v2",
+    "edge_id": "n027_n026",
+    "depart_minute": 57.339999999999996,
+    "arrive_minute": 59.349999999999994,
+    "source": "n027",
+    "target": "n026",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 58.199999999999996,
+    "truck_id": "v3",
+    "edge_id": "n028_n027",
+    "node": "n027",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 58.199999999999996,
+    "truck_id": "v3",
+    "edge_id": "n027_n019",
+    "depart_minute": 58.199999999999996,
+    "arrive_minute": 60.78999999999999,
+    "source": "n027",
+    "target": "n019",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 59.349999999999994,
+    "truck_id": "v2",
+    "edge_id": "n027_n026",
+    "node": "n026",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 59.349999999999994,
+    "truck_id": "v2",
+    "edge_id": "n026_n034",
+    "depart_minute": 59.349999999999994,
+    "arrive_minute": 61.019999999999996,
+    "source": "n026",
+    "target": "n034",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 60.78999999999999,
+    "truck_id": "v3",
+    "edge_id": "n027_n019",
+    "node": "n019",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 60.78999999999999,
+    "truck_id": "v3",
+    "station_id": "s013",
+    "node": "n019",
+    "amount": -1,
+    "load": 0,
+    "stock": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 60.78999999999999,
+    "truck_id": "v3",
+    "edge_id": "n019_n020",
+    "depart_minute": 60.78999999999999,
+    "arrive_minute": 63.08999999999999,
+    "source": "n019",
+    "target": "n020",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 61.019999999999996,
+    "truck_id": "v2",
+    "edge_id": "n026_n034",
+    "node": "n034",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 61.019999999999996,
+    "truck_id": "v2",
+    "edge_id": "n034_n033",
+    "depart_minute": 61.019999999999996,
+    "arrive_minute": 64.05,
+    "source": "n034",
+    "target": "n033",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 63.08999999999999,
+    "truck_id": "v3",
+    "edge_id": "n019_n020",
+    "node": "n020",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 63.08999999999999,
+    "truck_id": "v3",
+    "station_id": "s014",
+    "node": "n020",
+    "amount": 1,
+    "load": 1,
+    "stock": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 63.08999999999999,
+    "truck_id": "v3",
+    "edge_id": "n020_n012",
+    "depart_minute": 63.08999999999999,
+    "arrive_minute": 64.96999999999998,
+    "source": "n020",
+    "target": "n012",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 64.05,
+    "truck_id": "v2",
+    "edge_id": "n034_n033",
+    "node": "n033",
+    "load": 2
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 64.05,
+    "truck_id": "v2",
+    "edge_id": "n033_n041",
+    "depart_minute": 64.05,
+    "arrive_minute": 65.77,
+    "source": "n033",
+    "target": "n041",
+    "load": 2
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 64.96999999999998,
+    "truck_id": "v3",
+    "edge_id": "n020_n012",
+    "node": "n012",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 64.96999999999998,
+    "truck_id": "v3",
+    "edge_id": "n012_n013",
+    "depart_minute": 64.96999999999998,
+    "arrive_minute": 66.88999999999999,
+    "source": "n012",
+    "target": "n013",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 65.77,
+    "truck_id": "v2",
+    "edge_id": "n033_n041",
+    "node": "n041",
+    "load": 2
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 65.77,
+    "truck_id": "v2",
+    "station_id": "s034",
+    "node": "n041",
+    "amount": -2,
+    "load": 0,
+    "stock": 6
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 65.77,
+    "truck_id": "v2",
+    "edge_id": "n041_n033",
+    "depart_minute": 65.77,
+    "arrive_minute": 67.67999999999999,
+    "source": "n041",
+    "target": "n033",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 66.88999999999999,
+    "truck_id": "v3",
+    "edge_id": "n012_n013",
+    "node": "n013",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 66.88999999999999,
+    "truck_id": "v3",
+    "edge_id": "n013_n005",
+    "depart_minute": 66.88999999999999,
+    "arrive_minute": 69.03999999999999,
+    "source": "n013",
+    "target": "n005",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 67.67999999999999,
+    "truck_id": "v2",
+    "edge_id": "n041_n033",
+    "node": "n033",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 67.67999999999999,
+    "truck_id": "v2",
+    "station_id": "s026",
+    "node": "n033",
+    "amount": 1,
+    "load": 1,
+    "stock": 7
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 67.67999999999999,
+    "truck_id": "v2",
+    "edge_id": "n033_n025",
+    "depart_minute": 67.67999999999999,
+    "arrive_minute": 69.61,
+    "source": "n033",
+    "target": "n025",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 69.03999999999999,
+    "truck_id": "v3",
+    "edge_id": "n013_n005",
+    "node": "n005",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 69.03999999999999,
+    "truck_id": "v3",
+    "station_id": "s005",
+    "node": "n005",
+    "amount": -1,
+    "load": 0,
+    "stock": 5
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 69.03999999999999,
+    "truck_id": "v3",
+    "edge_id": "n005_n013",
+    "depart_minute": 69.03999999999999,
+    "arrive_minute": 71.22999999999999,
+    "source": "n005",
+    "target": "n013",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 69.61,
+    "truck_id": "v2",
+    "edge_id": "n033_n025",
+    "node": "n025",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 69.61,
+    "truck_id": "v2",
+    "edge_id": "n025_n024",
+    "depart_minute": 69.61,
+    "arrive_minute": 71.58,
+    "source": "n025",
+    "target": "n024",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 71.22999999999999,
+    "truck_id": "v3",
+    "edge_id": "n005_n013",
+    "node": "n013",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 71.22999999999999,
+    "truck_id": "v3",
+    "edge_id": "n013_n021",
+    "depart_minute": 71.22999999999999,
+    "arrive_minute": 73.24999999999999,
+    "source": "n013",
+    "target": "n021",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 71.58,
+    "truck_id": "v2",
+    "edge_id": "n025_n024",
+    "node": "n024",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 71.58,
+    "truck_id": "v2",
+    "station_id": "s018",
+    "node": "n024",
+    "amount": -1,
+    "load": 0,
+    "stock": 3
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 71.58,
+    "truck_id": "v2",
+    "edge_id": "n024_n025",
+    "depart_minute": 71.58,
+    "arrive_minute": 73.2,
+    "source": "n024",
+    "target": "n025",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 73.2,
+    "truck_id": "v2",
+    "edge_id": "n024_n025",
+    "node": "n025",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 73.2,
+    "truck_id": "v2",
+    "edge_id": "n025_n017",
+    "depart_minute": 73.2,
+    "arrive_minute": 75.02,
+    "source": "n025",
+    "target": "n017",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 73.24999999999999,
+    "truck_id": "v3",
+    "edge_id": "n013_n021",
+    "node": "n021",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 73.24999999999999,
+    "truck_id": "v3",
+    "edge_id": "n021_n029",
+    "depart_minute": 73.24999999999999,
+    "arrive_minute": 75.68999999999998,
+    "source": "n021",
+    "target": "n029",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 75.02,
+    "truck_id": "v2",
+    "edge_id": "n025_n017",
+    "node": "n017",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 75.02,
+    "truck_id": "v2",
+    "station_id": "s012",
+    "node": "n017",
+    "amount": 1,
+    "load": 1,
+    "stock": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 75.02,
+    "truck_id": "v2",
+    "edge_id": "n017_n025",
+    "depart_minute": 75.02,
+    "arrive_minute": 77.75999999999999,
+    "source": "n017",
+    "target": "n025",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 75.68999999999998,
+    "truck_id": "v3",
+    "edge_id": "n021_n029",
+    "node": "n029",
+    "load": 0
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 75.68999999999998,
+    "truck_id": "v3",
+    "edge_id": "n029_n030",
+    "depart_minute": 75.68999999999998,
+    "arrive_minute": 77.82999999999998,
+    "source": "n029",
+    "target": "n030",
+    "load": 0
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 77.75999999999999,
+    "truck_id": "v2",
+    "edge_id": "n017_n025",
+    "node": "n025",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 77.75999999999999,
+    "truck_id": "v2",
+    "edge_id": "n025_n026",
+    "depart_minute": 77.75999999999999,
+    "arrive_minute": 80.55,
+    "source": "n025",
+    "target": "n026",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 77.82999999999998,
+    "truck_id": "v3",
+    "edge_id": "n029_n030",
+    "node": "n030",
+    "load": 0
+  },
+  {
+    "type": "pickup",
+    "at_minute": 77.82999999999998,
+    "truck_id": "v3",
+    "station_id": "s023",
+    "node": "n030",
+    "amount": 1,
+    "load": 1,
+    "stock": 4
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 77.82999999999998,
+    "truck_id": "v3",
+    "edge_id": "n030_n031",
+    "depart_minute": 77.82999999999998,
+    "arrive_minute": 79.91999999999999,
+    "source": "n030",
+    "target": "n031",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 79.91999999999999,
+    "truck_id": "v3",
+    "edge_id": "n030_n031",
+    "node": "n031",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 79.91999999999999,
+    "truck_id": "v3",
+    "edge_id": "n031_n023",
+    "depart_minute": 79.91999999999999,
+    "arrive_minute": 81.76999999999998,
+    "source": "n031",
+    "target": "n023",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 80.55,
+    "truck_id": "v2",
+    "edge_id": "n025_n026",
+    "node": "n026",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 80.55,
+    "truck_id": "v2",
+    "edge_id": "n026_n027",
+    "depart_minute": 80.55,
+    "arrive_minute": 82.45,
+    "source": "n026",
+    "target": "n027",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 81.76999999999998,
+    "truck_id": "v3",
+    "edge_id": "n031_n023",
+    "node": "n023",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 81.76999999999998,
+    "truck_id": "v3",
+    "edge_id": "n023_n015",
+    "depart_minute": 81.76999999999998,
+    "arrive_minute": 84.09999999999998,
+    "source": "n023",
+    "target": "n015",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 82.45,
+    "truck_id": "v2",
+    "edge_id": "n026_n027",
+    "node": "n027",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 82.45,
+    "truck_id": "v2",
+    "edge_id": "n027_n028",
+    "depart_minute": 82.45,
+    "arrive_minute": 84.02,
+    "source": "n027",
+    "target": "n028",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 84.02,
+    "truck_id": "v2",
+    "edge_id": "n027_n028",
+    "node": "n028",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 84.02,
+    "truck_id": "v2",
+    "edge_id": "n028_n036",
+    "depart_minute": 84.02,
+    "arrive_minute": 85.78999999999999,
+    "source": "n028",
+    "target": "n036",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 84.09999999999998,
+    "truck_id": "v3",
+    "edge_id": "n023_n015",
+    "node": "n015",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 84.09999999999998,
+    "truck_id": "v3",
+    "edge_id": "n015_n007",
+    "depart_minute": 84.09999999999998,
+    "arrive_minute": 86.22999999999998,
+    "source": "n015",
+    "target": "n007",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 85.78999999999999,
+    "truck_id": "v2",
+    "edge_id": "n028_n036",
+    "node": "n036",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 85.78999999999999,
+    "truck_id": "v2",
+    "edge_id": "n036_n044",
+    "depart_minute": 85.78999999999999,
+    "arrive_minute": 87.47,
+    "source": "n036",
+    "target": "n044",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 86.22999999999998,
+    "truck_id": "v3",
+    "edge_id": "n015_n007",
+    "node": "n007",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 86.22999999999998,
+    "truck_id": "v3",
+    "station_id": "s006",
+    "node": "n007",
+    "amount": -1,
+    "load": 0,
+    "stock": 8
+  },
+  {
+    "type": "van_complete",
+    "at_minute": 86.22999999999998,
+    "truck_id": "v3",
+    "node": "n007",
+    "load": 0,
+    "distance_km": 32.88999999999999
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 87.47,
+    "truck_id": "v2",
+    "edge_id": "n036_n044",
+    "node": "n044",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 87.47,
+    "truck_id": "v2",
+    "edge_id": "n044_n045",
+    "depart_minute": 87.47,
+    "arrive_minute": 89.76,
+    "source": "n044",
+    "target": "n045",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 89.76,
+    "truck_id": "v2",
+    "edge_id": "n044_n045",
+    "node": "n045",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 89.76,
+    "truck_id": "v2",
+    "edge_id": "n045_n046",
+    "depart_minute": 89.76,
+    "arrive_minute": 92.05000000000001,
+    "source": "n045",
+    "target": "n046",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 92.05000000000001,
+    "truck_id": "v2",
+    "edge_id": "n045_n046",
+    "node": "n046",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 92.05000000000001,
+    "truck_id": "v2",
+    "edge_id": "n046_n054",
+    "depart_minute": 92.05000000000001,
+    "arrive_minute": 93.79,
+    "source": "n046",
+    "target": "n054",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 93.79,
+    "truck_id": "v2",
+    "edge_id": "n046_n054",
+    "node": "n054",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 93.79,
+    "truck_id": "v2",
+    "edge_id": "n054_n062",
+    "depart_minute": 93.79,
+    "arrive_minute": 95.27000000000001,
+    "source": "n054",
+    "target": "n062",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 95.27000000000001,
+    "truck_id": "v2",
+    "edge_id": "n054_n062",
+    "node": "n062",
+    "load": 1
+  },
+  {
+    "type": "edge_departure",
+    "at_minute": 95.27000000000001,
+    "truck_id": "v2",
+    "edge_id": "n062_n063",
+    "depart_minute": 95.27000000000001,
+    "arrive_minute": 97.26,
+    "source": "n062",
+    "target": "n063",
+    "load": 1
+  },
+  {
+    "type": "edge_arrival",
+    "at_minute": 97.26,
+    "truck_id": "v2",
+    "edge_id": "n062_n063",
+    "node": "n063",
+    "load": 1
+  },
+  {
+    "type": "drop_off",
+    "at_minute": 97.26,
+    "truck_id": "v2",
+    "station_id": "s051",
+    "node": "n063",
+    "amount": -1,
+    "load": 0,
+    "stock": 6
+  },
+  {
+    "type": "van_complete",
+    "at_minute": 97.26,
+    "truck_id": "v2",
+    "node": "n063",
+    "load": 0,
+    "distance_km": 36.99
+  }
+]
